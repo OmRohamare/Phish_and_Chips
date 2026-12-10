@@ -1,0 +1,99 @@
+{
+  "total_auto_misroutes_stage3": 9,
+  "fraud_misses_stage3": 0,
+  "oos_false_accepts_stage3": 6,
+  "cross_queue_misroutes_stage3": 3,
+  "rows_written": 30,
+  "top_queue_confusions": [
+    [
+      "CARDS -> CHARGES",
+      6
+    ],
+    [
+      "CHARGES -> CARDS",
+      4
+    ],
+    [
+      "TOPUPS -> TRANSFERS",
+      4
+    ],
+    [
+      "CARDS -> ACCOUNT",
+      2
+    ],
+    [
+      "CHARGES -> FRAUD",
+      2
+    ],
+    [
+      "FRAUD -> CARDS",
+      2
+    ],
+    [
+      "CARDS -> FRAUD",
+      2
+    ],
+    [
+      "ACCOUNT -> TOPUPS",
+      2
+    ],
+    [
+      "TRANSFERS -> TOPUPS",
+      2
+    ],
+    [
+      "CASH -> TRANSFERS",
+      2
+    ]
+  ],
+  "top_intent_confusions": [
+    [
+      "declined_card_payment (CARDS) -> CHARGES",
+      3
+    ],
+    [
+      "extra_charge_on_statement (CHARGES) -> FRAUD",
+      2
+    ],
+    [
+      "supported_cards_and_currencies (CARDS) -> CHARGES",
+      2
+    ],
+    [
+      "verify_source_of_funds (ACCOUNT) -> TOPUPS",
+      2
+    ],
+    [
+      "card_payment_not_recognised (FRAUD) -> CHARGES",
+      2
+    ],
+    [
+      "order_physical_card (CARDS) -> ACCOUNT",
+      1
+    ],
+    [
+      "declined_cash_withdrawal (CASH) -> CARDS",
+      1
+    ],
+    [
+      "pending_cash_withdrawal (CASH) -> TOPUPS",
+      1
+    ],
+    [
+      "declined_card_payment (CARDS) -> TRANSFERS",
+      1
+    ],
+    [
+      "country_support (ACCOUNT) -> CASH",
+      1
+    ],
+    [
+      "reverted_card_payment? (CHARGES) -> CARDS",
+      1
+    ],
+    [
+      "unable_to_verify_identity (ACCOUNT) -> TRANSFERS",
+      1
+    ]
+  ]
+}
