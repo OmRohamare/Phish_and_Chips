@@ -1,0 +1,22 @@
+{
+  "gold": "C:\\Users\\roham\\.gemini\\antigravity\\scratch\\build3-support-inbox-triage\\data\\field_a.csv",
+  "pred": "C:\\Users\\roham\\.gemini\\antigravity\\scratch\\build3-support-inbox-triage\\results\\field\\field_a_keyword.csv",
+  "commit": "7603fce",
+  "n": 360,
+  "auto": 261,
+  "mis": 30,
+  "fraud": 90,
+  "fraud_missed": 26,
+  "oos": 0,
+  "oos_auto": 0,
+  "humans": 99,
+  "cost": 151077.78,
+  "terms": {
+    "Fraud messages auto-routed to a wrong queue": false,
+    "Out-of-scope messages auto-routed": null,
+    "Misroutes among auto-routed messages": false,
+    "Messages auto-routed": true,
+    "Cost per 1,000 messages": false
+  },
+  "all_terms_pass": false
+}

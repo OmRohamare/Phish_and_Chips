@@ -1,0 +1,1594 @@
+id,text,queue
+V0000,Do I need to do anything special for my friend to send money to my account?,TRANSFERS
+V0001,I was mugged.  They took everything.  I can't use the app.  What do I do?,FRAUD
+V0002,My transaction is showing several times.,CHARGES
+V0003,Which cards are accepted for topping up?,CARDS
+V0004,Why couldn't I get cash from an ATM?,CASH
+V0005,Where do you need to live to receive card,CARDS
+V0006,"I made a card payment, but it has been declined?",CARDS
+V0007,I wanted to take out $100 but I only got $20.,CASH
+V0008,How do I get extra cards?,CARDS
+V0009,I still haven't gotten my new card.  When will it get here?,CARDS
+V0010,I think my top up is still pending?,TOPUPS
+V0011,"My new card just arrived, how can I activate it?",CARDS
+V0012,How do I verify the source of my funds?,ACCOUNT
+V0013,I am in the EU. Can I get one of your cards?,ACCOUNT
+V0014,What is the procedure for topping up with a cheque?,TOPUPS
+V0015,Why am I being a charged for using my card?,CHARGES
+V0016,Where do I go to order my card?,CARDS
+V0017,"I just recently got a new beach condo in Bora Bora, and to furnish it I used this account a lot from overseas. It's upsetting, being a long-time customer of yours, that I saw extra fees on my account from my currency transfer. Is this what I should expect from you in the future?",CHARGES
+V0018,Can you make sure I get a MasterCard and not a Visa?,CARDS
+V0019,Can I check my recent refund in my statement?,CHARGES
+V0020,Why hasn't the money transfer arrived yet?,TRANSFERS
+V0021,"I took out money, and didn't get all of it.",CASH
+V0022,I entered the correct pin but I still couldnt get funds.,CASH
+V0023,Which countries do you currently support?,ACCOUNT
+V0024,Why hasn't the money I transferred into my account shown up yet?,TRANSFERS
+V0025,"I had a cheque deposited, but I don't see my money yet?",TOPUPS
+V0026,I put some money in my account the other day but now its gone? Why is this?,TOPUPS
+V0027,What is the amount of time transfers usually take from the UK? I had just completed a transfer and nothing seems to be showing up so I need to be sure things are alright.,TRANSFERS
+V0028,I withdrew cash and was charged,CHARGES
+V0029,Why are you charging fees on cash withdrawals? I went to withdraw some money earlier today after buying groceries. There's a fee that wasn't there before.,CHARGES
+V0030,Is the top-up amount unlimited?,TOPUPS
+V0031,What happens with the duplicate charge in my account?,CHARGES
+V0032,What does it mean if my cash withdrawal is pending?,CASH
+V0033,top up not completed,TOPUPS
+V0034,Can I use this card at any ATM?,CASH
+V0035,"On a card payment, why is there a fee?",CHARGES
+V0036,my friend has not got the money I sent last week.,TRANSFERS
+V0037,"I bought something in another currency, but the exchange rate was incorrect.",CHARGES
+V0038,Why was money taken for a transfer?,CHARGES
+V0039,How do I top up using my card?,TOPUPS
+V0040,Why isn't my purchase exchange rate correct?,CHARGES
+V0041,How many digits identify the top-up verification code?,TOPUPS
+V0042,How can receive a physical card,CARDS
+V0043,How do I verify my ID?,ACCOUNT
+V0044,How long will it take for my transfer to arrive?,TRANSFERS
+V0045,Is there a way yo change my PIN?,CARDS
+V0046,This exchange rate you use is awful! Please tell me this is a mistake and not the official interbank exchange rate!,CHARGES
+V0047,"As I double checked that I have the correct account details that i submitted , they're right for sure. Transfer is still pending so far.",TRANSFERS
+V0048,Is it okay to hold money in multiple currencies?,CHARGES
+V0049,Am I able to cancel a transfer I just made,TRANSFERS
+V0050,My payment for my card is not working,CARDS
+V0051,Tell me what the steps for the identity checks are,ACCOUNT
+V0052,Where can I activate my card?,CARDS
+V0053,A fee came along with me paying with card,CHARGES
+V0054,"Hi, I made a transfer yesterday that I need to reverse.  I need to put the money in a different account.",TRANSFERS
+V0055,What do you demand for identity verification?,ACCOUNT
+V0056,Explain why my top up has been reverted please.,TOPUPS
+V0057,"If I bought something I didn't like, can I get a refund?",CHARGES
+V0058,Why is the exchange rate different from what I expected?,CHARGES
+V0059,Why is the cash transaction still showing as not completed?,CASH
+V0060,"My card payment is just showing up as pending since forever, what's going on with that, it should be going through at some point?",CHARGES
+V0061,Have have a small charge on my account from someone I purchased with but I'm not sure what it relates to.,CHARGES
+V0062,When will my cheque be processed?,TOPUPS
+V0063,How come I can't seem to verify my id?,ACCOUNT
+V0064,When can I expect my refund?,CHARGES
+V0065,Who do I make a check out to if I want to top off my account?,TOPUPS
+V0066,Can I use my American Express card with Apple Pay?,CARDS
+V0067,why do you charge for transfers?,CHARGES
+V0068,Is there a reason why top-up needs verifying?,TOPUPS
+V0069,What is necessary for the identity verification?,ACCOUNT
+V0070,I cant transfer money into my account,TRANSFERS
+V0071,How to receive transfers from my employer when I get paid in GBP?,TRANSFERS
+V0072,I could not get money from an ATM,CASH
+V0073,Why is my card payment still listed as pending?,CHARGES
+V0074,When does my transfer from the US arrive in my account?,TRANSFERS
+V0075,Can I see where my money came from?,ACCOUNT
+V0076,what is the leadtime for a new card to show up in the mail?,CARDS
+V0077,My top-up was rejected by an app.,TOPUPS
+V0078,How do I begin the process of a refund?,CHARGES
+V0079,I deposited money but my balance hasn't been updated yet.,TOPUPS
+V0080,"Hi, I am experiencing problems while trying to top-up with my card. I have never experienced any problems doing this before. Could you please help me?",TOPUPS
+V0081,The app says I made a cash withdrawal that I didn't make,FRAUD
+V0082,How can I reset my PIN?,CARDS
+V0083,How do i authenticate a top-up card?,TOPUPS
+V0084,google pay top up did not work,CARDS
+V0085,What limits are the to top-ups?,TOPUPS
+V0086,I don't understand where this charge came from.,FRAUD
+V0087,Why doesn't my card work for any transactions?,CARDS
+V0088,When I made a cash transfer abroad the wrong exchange rate was applied,CHARGES
+V0089,"I moved, can I edit my personal details?",ACCOUNT
+V0090,What is the number of transactions for one disposable card?,CARDS
+V0091,I think my phone was stolen. What can I do?,FRAUD
+V0092,"My card is showing a fee from when I used it, but I thought this card was supposed to be fee free?",CHARGES
+V0093,Is there a way to link the card i just got?,CARDS
+V0094,I made a deposit in the ATM and it has not cleared,CASH
+V0095,My card payment did not go through.,CARDS
+V0096,Why do you have the identity check,ACCOUNT
+V0097,I'm confused as to why my top-up did not go through.,TOPUPS
+V0098,I do not understand what this particular direct debit is ?,FRAUD
+V0099,How can a payment be declined,CARDS
+V0100,Why do you need to verify my identity?,ACCOUNT
+V0101,"Visa and MasterCard, can I get them both?",CARDS
+V0102,I have tried using my card for the first time at the ATM of Notting Hill to withdrawal cash but it didn't work. Does this mean my card isn't working?,CASH
+V0103,I need my card to be activated right now.,CARDS
+V0104,My transfer has been pending for a long time now. I already double checked my account info and it is correct. Why is it taking so long in 2018 to transfer money?,TRANSFERS
+V0105,Why is my card payment still pending?,CHARGES
+V0106,Where are the ATMs that I can use Mastercard?,CASH
+V0107,I think there's been an unauthorized cash withdrawal from my account.,FRAUD
+V0108,How can I receive money?,TRANSFERS
+V0109,How do I check to see why my card payment was declined?,CARDS
+V0110,"HELP! I tried to get cash and it gave me some, but not the right amount!",CASH
+V0111,"I just want to top-up, why do I need to verify anything?",TOPUPS
+V0112,What currencies do you accept to add money?,CARDS
+V0113,"I put in a payment a while ago and it has still not cleared and is showing up as ""pending"", how long does it take to clear?",CHARGES
+V0114,I don't recognize a charge on my statement.,FRAUD
+V0115,Help!  In the app there is a direct debit that I don't remember.,FRAUD
+V0116,Why are you charging me for ATM withdrawal? It has always been free before.,CHARGES
+V0117,Does this program take SWIFT transfers?,CHARGES
+V0118,Help please!  My rent payment is coming out tomorrow and I made a payment mistake yesterday! Can you put in in the correct account?,TRANSFERS
+V0119,When will I get my card shipped to me?,CARDS
+V0120,My cash withdrawal isnt showing on my account,CASH
+V0121,Do i have to wait to get the pin or can i set up a pin,CARDS
+V0122,I need to make a transfer but it keeps getting declined I need Help!,TRANSFERS
+V0123,Where do I find how to top off with a check?,TOPUPS
+V0124,Why do I have to give you my drivers license,ACCOUNT
+V0125,Someone else might be using my card without my permission.,FRAUD
+V0126,"I was charged a transfer fee, why is that?",CHARGES
+V0127,I have been trying unsuccessfully to top-up my card.  Is the system down or not working properly?,TOPUPS
+V0128,I have not received a refund.,CHARGES
+V0129,I requested a refund from a merchant but don't see the money in my account.  Are you able to check with the merchant or process the refund manually?,CHARGES
+V0130,The $1.00 has still not been reverted as indicated in the previous email.,CHARGES
+V0131,What fiduciary currencies are supported for tenure and exchange?,CHARGES
+V0132,"I am getting charged fees on some payments.  Please help me understand, where are these fees disclosed?",CHARGES
+V0133,I received my new card.  Where is it in the app?,CARDS
+V0134,I want to have multiple currencies in my account if possible.,CHARGES
+V0135,"Hello there, I tried using crypto top up today but it's not working for me, might it be due to the kind of bank I'm using or the country that I'm from?Money is also missing from my account",TOPUPS
+V0136,Do I get charged for withdrawals?,CHARGES
+V0137,I thought it was free to make a withdrawal. So how much does it cost now?,CHARGES
+V0138,I want to get a virtual card!,CARDS
+V0139,tell me why I was charged more with my card?,CHARGES
+V0140,How do you determine the exchange rate?,CHARGES
+V0141,I can't see a refund for a return I completed recently.,CHARGES
+V0142,Your company is lame. Shut down all my account services right now.,ACCOUNT
+V0143,I didn't make this payment!,FRAUD
+V0144,I live in the EU - can I get a card?,ACCOUNT
+V0145,How can I request cash back? The ATM just gave me a different amount than what I've been charged though...,CASH
+V0146,"I want to transfer money into my account, what do I do?",TRANSFERS
+V0147,There are funds in my app that I did not receive.,FRAUD
+V0148,My Identity verification hasn't passed yet is it possible to use my account?,ACCOUNT
+V0149,I need you to delete my account now.,ACCOUNT
+V0150,What do I have to do to get my PIN unblocked?,CARDS
+V0151,Where is my missing cheque I deposited?,TOPUPS
+V0152,Which fiat currencies are supported by you?,CHARGES
+V0153,I can't remember my passcode.,ACCOUNT
+V0154,I have kids and I'm curious at what age could they start to use your service.,ACCOUNT
+V0155,I tried to get cash but it was declined!,CASH
+V0156,Can an apple watch be used to tup-up?,CARDS
+V0157,Why was I not able to take cash from the ATM?,CASH
+V0158,How can I find out the source of my available cash?,ACCOUNT
+V0159,what is the limit for top-ups?,TOPUPS
+V0160,What happened to my Top-Up? It's not reflected.,TOPUPS
+V0161,Will you send me a new card in China?,CARDS
+V0162,What currency is supported for exchanges and holding?,CHARGES
+V0163,"Hi, I was looking over my card receipts for the past week and I realize I had a charge put through two times for the same single restaurant visit. Can one of the charges be removed so that I can get the money back that was mistakenly taken from my account?",CHARGES
+V0164,Who can I speak with regarding a lost card?,FRAUD
+V0165,I am still waiting for verification.  Can I use my account before I am verified?,ACCOUNT
+V0166,Where is my virtual card?,CARDS
+V0167,"Hi, In morning, i was trying to withdraw money from my card, but it got declined. So far it was working fine. Could you please check my card.",CASH
+V0168,Transfer was declined.,TRANSFERS
+V0169,"My wallet was just stolen, and they've already used my card! Please help, I can't afford to lose more money!",FRAUD
+V0170,"Hello. Please, would you tell me if you have or have not received funds for a refund that I recently requested for a big purchase? I've contacted the merchant, but I can't tell that they have taken any action on it.",CHARGES
+V0171,"I've been waiting since Friday, where is my money?",TRANSFERS
+V0172,"Hello, I wanted to get some more information about ATM Withdraw Fee. I have been withdrawing money for years and notice this charge on my account. I always thought it was no fee since its you guys ATM company that I am withdrawing. Can you please explain?",CHARGES
+V0173,Is there a reason there's an extra fee on my statement?,CHARGES
+V0174,I need assistance to activate the card on my account.,CARDS
+V0175,where do you have locations at,ACCOUNT
+V0176,I did not receive the right amount of cash.,CASH
+V0177,Am I able to get this shipped to China?,CARDS
+V0178,"I tried to use my debit card, but the payment did not work.",CHARGES
+V0179,Do i have to verify who I am?,ACCOUNT
+V0180,I need clarity on why my card is not working.,CARDS
+V0181,I want to close my account. The service you provide is unsatisfactory to me.,ACCOUNT
+V0182,"I got my card now, how do I make it show up in the app?",CARDS
+V0183,What do I have to do to cancel a transfer?,TRANSFERS
+V0184,I could not get the cash I wanted,CASH
+V0185,"I am getting an error stating my transfer is not possible while transferring money. Let me know the issue as its the first time i am getting error, earlier it used to work.",TRANSFERS
+V0186,How long will it take to verify my account?,ACCOUNT
+V0187,A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly.,TRANSFERS
+V0188,I have a fee listed for a transfer.,CHARGES
+V0189,I got charged twice with a duplicate card. How do I resolve this?,CHARGES
+V0190,I can't see my top up in my wallet!,TOPUPS
+V0191,"When I was traveling abroad, the exchange rate was applied wrong.",CHARGES
+V0192,I may have entered the PIN wrong and the account is blocked.  What do I have to do to get it unblocked.,CARDS
+V0193,Is there an option to top up with a cheque?,TOPUPS
+V0194,I noticed my transfer was declined.,TRANSFERS
+V0195,"My app says I made a withdrawal, but I didn't.",FRAUD
+V0196,Some cash I didn't get shows in my app,FRAUD
+V0197,I don't know how to verify my identity.,ACCOUNT
+V0198,I want to see what this fee is on my card payment.,CHARGES
+V0199,How do I add cash to my account?,TOPUPS
+V0200,I believe that my card has been stolen!,FRAUD
+V0201,What forms of payment do you accept?,CARDS
+V0202,What are the sources for the funds in my account?,ACCOUNT
+V0203,How do I start an exchange between GBP and AUD?,CHARGES
+V0204,What's going on with my card? I've tried multiple times and it never goes through.,CARDS
+V0205,why would a merchant refuse a payment,CHARGES
+V0206,Why was I charged a fee to transfer money?,CHARGES
+V0207,Which flat currencies do you support for holding and exchange?,CHARGES
+V0208,What is happening?  I have tried to transfer money 5x already.  Is the system down?  This shouldnt be happening as this is a basic transfer.,TRANSFERS
+V0209,Why is their a charge pending on my card still?,CHARGES
+V0210,My card's expiration date is close.,CARDS
+V0211,I would like to get a few more physical cards.,CARDS
+V0212,Will money be added automatically when necessary?,TOPUPS
+V0213,Can this card be used at all ATMs?,CASH
+V0214,Can top ups be done from an apple watch.,CARDS
+V0215,Why hasn't my balance been updated? I've deposited a few cheques some days ago!,TOPUPS
+V0216,what is a virtual and how do i get one,CARDS
+V0217,exchanging currencies costs what?,CHARGES
+V0218,"My bank app said that I got cash from an ATM, but that's a mistake.",FRAUD
+V0219,How long does it take for my physical card to be delivered.,CARDS
+V0220,What does it mean when a cash withdrawal is pending?,CASH
+V0221,"Hello, I have recently made a purchase and have decided to cancel my purchase. Is there any way that you can cancel that transaction for me so I can get the money back? It's very important.",CHARGES
+V0222,How long will a transfer from Europe take?,TRANSFERS
+V0223,How much is it to use my US debit or credit card to top up?,CHARGES
+V0224,There's a duplicate charge on my account?,CHARGES
+V0225,"I tried to top up, but it didn't finish.",TOPUPS
+V0226,"I have a cash withdrawal that says it's pending, why?",CASH
+V0227,Which countries can I change my PIN in?,CARDS
+V0228,Do you charge anything for topping up?,CHARGES
+V0229,what is the price of a transfer?,CHARGES
+V0230,"What is the reason when I tried to pay contactless at the bus, it didnt work?",CARDS
+V0231,I'm not certain my top-up went through yet.,TOPUPS
+V0232,Can this app exchange American and English currency?,CHARGES
+V0233,Is my daughter eligible to open an account?,ACCOUNT
+V0234,why have I got a pending transfer? I'm confused!!,TRANSFERS
+V0235,What is the process for activating my card and using it?,CARDS
+V0236,What are the maximum amount you can do for auto top-up?,TOPUPS
+V0237,After my card expires what should I do?,CARDS
+V0238,I have been charged for one thing two times.,CHARGES
+V0239,Need help to get my card to work.,CARDS
+V0240,When I got cash I believe that the exchange rate was wrong,CHARGES
+V0241,The cheque I deposited isn't showing in my account,TOPUPS
+V0242,How do I change my account details?,ACCOUNT
+V0243,What's my limit for topping up?,TOPUPS
+V0244,I tried to transfer some money and it hasn't done it yet - what's going on?,TRANSFERS
+V0245,Can you explain to me why a cash withdrawal shows up as pending?,CASH
+V0246,What's the procedure for getting a card?,CARDS
+V0247,I question today's exchange rate for rubles into pounds. I was hoping for a better return.,CHARGES
+V0248,Can you see my new balance yet?,TRANSFERS
+V0249,Why can't I use a disposable card?,CARDS
+V0250,What could the reason be that my payment card was declined?,CARDS
+V0251,Someone might be using my card.  What should I do?,FRAUD
+V0252,How will I know what the exchange rate is?,CHARGES
+V0253,Help me. My transfer was declined. How could this happen?,TRANSFERS
+V0254,Can I change or hold different currency?,CHARGES
+V0255,I was supposed to get a refund but I do not see it on my statement. When is it going to be updated?,CHARGES
+V0256,What places accept my card?,CARDS
+V0257,Am I able to return an item for a refund?,CHARGES
+V0258,Tell me why I need top-up to be verified?,TOPUPS
+V0259,how do i get top up with cash deposit,TOPUPS
+V0260,What will my exchange rate be?,CHARGES
+V0261,I paid with a card and there is an extra charge. Why?,CHARGES
+V0262,Why didn't I receive all the cash I requested?,CASH
+V0263,"On my last trip, I received the incorrect exchange rate.",CHARGES
+V0264,I see a direct debit charge that I did not approve,FRAUD
+V0265,I see a charge of 1L I do not recognize on my statement,CHARGES
+V0266,"I'm not happy, I want to close my account.",ACCOUNT
+V0267,How are your exchange rates calculated?,CHARGES
+V0268,can i transfer money i the app,TRANSFERS
+V0269,What are the exchange rates you assign?,CHARGES
+V0270,The card PIN?,CARDS
+V0271,Why was there a fee on my cash withdrawal?,CHARGES
+V0272,What are these disposable virtual cards all about?,CARDS
+V0273,Please help me get a Visa card.,CARDS
+V0274,My refund has not yet been credited on my statement,CHARGES
+V0275,How can I investigate a missing refund?,CHARGES
+V0276,Where can I get my card PIN?,CARDS
+V0277,Why did the funds not transfer to another recipient?,TRANSFERS
+V0278,I have been trying to make transfers to another account but I keep getting a declined notice. I have checked all of my information more than once and my information is accurate.,TRANSFERS
+V0279,I need my payment in another currency,TRANSFERS
+V0280,I need to know what's going on. I was under the impression you offered cryto top up which doesn't seem to be working and money has just vanished from my account.,TOPUPS
+V0281,What is the charge for topping up a card?,CHARGES
+V0282,Where is the cash I deposited?,TOPUPS
+V0283,What is your opinion on the exchange rate?,CHARGES
+V0284,where do i go to transfer money from one account to this one,TRANSFERS
+V0285,Where can I locate my PIN at?,CARDS
+V0286,Your service is bad.  Close my account.,ACCOUNT
+V0287,I was charged twice for a few things this week when I only bought one. What do I do?,CHARGES
+V0288,"My mother deposited a cheque into my account last week, why is it still not showing up?",TOPUPS
+V0289,I just got an error message saying my transfer is not possible? Why is that? I've transferred money before and it worked without problem,TRANSFERS
+V0290,Is there a limit on disposable cards?,CARDS
+V0291,What ATMs can I use my card at?,CASH
+V0292,I need to reset the passcode.,ACCOUNT
+V0293,"I used my card to top up, but now I don't see the money in my account.",TOPUPS
+V0294,And do you have virtual cards instead of physical ones?,CARDS
+V0295,I need a refund. This is not what i wanted.,CHARGES
+V0296,How does it work when I transfer money into my account?,TRANSFERS
+V0297,How many disposable cards can I have at one time?,CARDS
+V0298,This debit is not my transcation. How do I get my money out back?,FRAUD
+V0299,"I thought I lost my card but I found it today, so I would like to reactivate it.",CARDS
+V0300,What is the procedure for an expired card?,CARDS
+V0301,How can I get a refund for an item I purchased but has not yet arrived?,CHARGES
+V0302,"Hi, My card is getting declined during top-up. As it urgent, could you please resolve this issue, or guide me with other alternatives if any.",TOPUPS
+V0303,"This morning I wanted to make a withdrawal before work, but my card was declined! Please double check it for me as this is the first time it was declined.",CASH
+V0304,I'm still waiting for my card that was issued a week ago. What should I do?,CARDS
+V0305,Are there steps I need to take before my card expires?,CARDS
+V0306,Why am I charged a fee for withdrawing cash?,CHARGES
+V0307,where can I change my address?,ACCOUNT
+V0308,"I transferred money, why was charged for an extra fee?",CHARGES
+V0309,I need to change my personal details in my account.,ACCOUNT
+V0310,Do you accept SWIFT transfers?,CHARGES
+V0311,What is your exchange rate between UK pounds and Russian rubles for my last transaction,CHARGES
+V0312,I messed up and made a transaction using the wrong account.,TRANSFERS
+V0313,Can I change my pin number at a cash machine?,CARDS
+V0314,"My card was used without my permission, what do I do?",FRAUD
+V0315,I was checking my statement and my top-up has been reverted,TOPUPS
+V0316,How can I information on my limit for top-ups?,TOPUPS
+V0317,I can't see my cash deposit in my account.,TOPUPS
+V0318,"I want to transfer money to a beneficiary, but I couldn't.",TRANSFERS
+V0319,What are the fiat currencies used?,CHARGES
+V0320,What do you charge for an exchange fee?,CHARGES
+V0321,What are the requirements to open an account for a minor?,ACCOUNT
+V0322,How many disposable virtual cards can you have?,CARDS
+V0323,For some reason my card payment hasn't worked. what can I do to look into that?,CARDS
+V0324,What kind of cards are supported?  What currency?,CARDS
+V0325,Is it possible for me to give my daughter a second card for this account?,CARDS
+V0326,Hello. Can you help figure out why the recent transfer from my UK bank account isn't showing up?,TRANSFERS
+V0327,I exchange currencies a lot.  Can I get a discount?,CHARGES
+V0328,"The transaction for the cash I pulled out of the ATM earlier is pending in the app, but how if I already have the cash?",CASH
+V0329,"So earlier I went to an ATM and got cash. But when I checked the app, it states that the withdrawal is pending. How can that be when I have the cash on me?",CASH
+V0330,Is it possible for a person who lives in the US to get a card?,ACCOUNT
+V0331,Do the disposable cards have any restrictions on them?,CARDS
+V0332,I need your help immediately.  There is a 500£ cash withdrawal that I know nothing about.  I think my account has become compromised.,FRAUD
+V0333,Since I just got married I need to change my name.,ACCOUNT
+V0334,How do I activate and link my new card?,CARDS
+V0335,I have an unusual payment in my statement,FRAUD
+V0336,Can I open up an account for my child?,ACCOUNT
+V0337,How can my account have money transferred into it?,TRANSFERS
+V0338,"How long does it take for transfers to be approved?  I sent funds to my girlfriend, and she says that she has not seen any approved funds in her account.",TRANSFERS
+V0339,Why would a card payment be declined?,CARDS
+V0340,The ATM is showing it gave me the money I requested but I didn't get that amount.,CASH
+V0341,A mortgage payment I'm making is giving me an error message.  This is the first time I'm making this payment and want to know what's wrong.,TRANSFERS
+V0342,Why was I not able to get cash from the ATM?,CASH
+V0343,Where can I find top up by cash deposit?,TOPUPS
+V0344,I believe i was charged for making a withdrawal after i went grocery shopping. Are you guys charging for this now?,CHARGES
+V0345,Why do you ask for top-up verification?,TOPUPS
+V0346,"The card I thought I lost was in my jacket pocket this morning, so can I reactivate that?",CARDS
+V0347,disposable virtual card can be ordered where?,CARDS
+V0348,What do I do if my card is not working?,CARDS
+V0349,how do i get into my account and edit my details,ACCOUNT
+V0350,My credit card for was not approved for a top-up transaction.  What happened?,TOPUPS
+V0351,how can i get it to add money automatically while travelling,TOPUPS
+V0352,The app is showing mt withdrawals that aren't  mine.,FRAUD
+V0353,"I'm looking in the App and can't find my PIN, where should I look?",CARDS
+V0354,When is a payment I made with my card going to clear>,CHARGES
+V0355,What's the foreign exchange rate I will receive?,CHARGES
+V0356,What should I do with my stuck ATM?,CASH
+V0357,what I need to verify my account,ACCOUNT
+V0358,How do I reactivate a card I thought I lost?,CARDS
+V0359,When will my deposit post to my account?,TOPUPS
+V0360,Explain the activation method for this card,CARDS
+V0361,Is there any reason why my card didn't work when I tried to top up?,TOPUPS
+V0362,Is there a fee to order a physical card?,CARDS
+V0363,I'm confused as to why my transfer is still listed as pending on the website.,TRANSFERS
+V0364,I am trying to transfer money and something is going wrong.,TRANSFERS
+V0365,I do not understand why my pass-code is not working.,ACCOUNT
+V0366,Why can't I make multiple payments with my virtual card?,CARDS
+V0367,"Please help me in this, as i was unable to make any payment by my new card,  it was getting declined repeatedly. I am not very happy with this incident.",CARDS
+V0368,Can you tell me why I haven't received my new card?,CARDS
+V0369,Please explain your exchange rate policy.,CHARGES
+V0370,Why is there an extra pound charge that is pending?,CHARGES
+V0371,My cash deposit hasn't posted to my account.,TOPUPS
+V0372,Can i add a new currency to my account?,CHARGES
+V0373,"I cannot remember my passcode, is there a way to retrieve it?",ACCOUNT
+V0374,I didn't get the right amount of  cash because of the exchange rate.,CHARGES
+V0375,A seller is stating that they haven't received money yet when the money has already deducted from my account.,CHARGES
+V0376,Is it possible to get both a Visa and a Mastercard?,CARDS
+V0377,How do I change to a different currency?,CHARGES
+V0378,What is the reason for the identity check,ACCOUNT
+V0379,Can you help me? I have a duplicate transaction on my account and I don't understand why.,CHARGES
+V0380,Where's my top up code?,TOPUPS
+V0381,What is the charge for receiving a SEPA transfer?,CHARGES
+V0382,"Why did I get charged a fee, I thought it was free?",CHARGES
+V0383,"I got my American Express in Apple Pay, why is top up not working correctly?",CARDS
+V0384,I have not seen any changes in my account balance(s) after making a transfer.,TRANSFERS
+V0385,I can't enter my passcode.,ACCOUNT
+V0386,How long does my top up pending last?,TOPUPS
+V0387,I think I was charged extra on my payment on last Saturday.  Maybe the exchange rate was wrong?  I'd like a refund.,CHARGES
+V0388,The exchange rate was incorrect for an item I bought.,CHARGES
+V0389,Why do I get declined when I try to withdraw cash?,CASH
+V0390,"I would like a disposable virtual card, could I get one?",CARDS
+V0391,Why hasn't my transaction completed?,TRANSFERS
+V0392,"my money, where is it coming from?",ACCOUNT
+V0393,"Help!  I fear that my card was stolen,",FRAUD
+V0394,I want to transfer money using my credit card.,TOPUPS
+V0395,How can I fix my contactless?,CARDS
+V0396,I bought something online a week ago and i never got it in the mail.Can I just get my money back now I don't want to keep waiting on something that isn't going to show up.,CHARGES
+V0397,"How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet",TRANSFERS
+V0398,Why have I been charged a small fee to use my card?,CHARGES
+V0399,This is the first time I've tried to get my money out of an ATM and it didn't work. Please give me my money,CASH
+V0400,I sent a check into the system but still haven't received the cash yet,TOPUPS
+V0401,"When I got cash, my exchange rate was off.",CHARGES
+V0402,Where is my recent refund in the my statement?,CHARGES
+V0403,My card payment failed.,CARDS
+V0404,How do I make my transfer go through,TRANSFERS
+V0405,"If I want to topup by card, how do I do it?",CARDS
+V0406,"It says that my payment is pending, what does that mean?",CHARGES
+V0407,My recent transfer didn't go through - why not?,TRANSFERS
+V0408,How can I the person see my money transaction?,TRANSFERS
+V0409,I think my card is lost.  What do I do?,FRAUD
+V0410,I need a disposable virtual card.,CARDS
+V0411,How can I exchange GBP for AUD?,CHARGES
+V0412,My statement shows charges for things I never purchased. Were my account details stolen?,FRAUD
+V0413,I made a payment but it's still pending,CHARGES
+V0414,I would like to get an item refunded,CHARGES
+V0415,Where can I get a new passcode?,ACCOUNT
+V0416,I was attempting to top up with my card but the money has vanished!,TOPUPS
+V0417,why and how soon do I have to have proof of identity to you?,ACCOUNT
+V0418,Can I use this app for any currency?,CARDS
+V0419,"There's a payment with my card that I definitely didn't do myself, never seen that name before.",FRAUD
+V0420,I was charged an extra dollar on my account and would like to know the reason.,CHARGES
+V0421,Where can I find the verification code for a top-up?,TOPUPS
+V0422,My card rejected a cash withdrawal. Why?,CASH
+V0423,"While transferring money, its getting error out as my transfer is not possible. Please help me in this as earlier i was able to do it successfully.",TRANSFERS
+V0424,how much does it cost to add money to my card,CHARGES
+V0425,Why is my top-up pending?,TOPUPS
+V0426,"I just went through a old statement and noticed that a very large payment went through and i did not make it. It was from a few months ago, can I still dispute the payment?",FRAUD
+V0427,Can it add money automatically while travelling,TOPUPS
+V0428,I've changed my mind on an item.  How do I get a refund?,CHARGES
+V0429,"I need a second card, can I have more than one?",CARDS
+V0430,Are there fees for adding money with an International card?,CHARGES
+V0431,I was making a purchase and it was declined and I wanted to know why.,TRANSFERS
+V0432,How many physical cards am I allowed to have?,CARDS
+V0433,I only got $20 of the $100 that I attempted to withdraw.,CASH
+V0434,"No transactions are being accepted, what's wrong with my card?",CARDS
+V0435,"After I got my cash, I found out my exchange rate was wrong.",CHARGES
+V0436,I just received my card and I'd like to activate it.,CARDS
+V0437,I lost my phone. What do I need to do?,FRAUD
+V0438,"Hi, I am currently in the process of buying a flat and I am waiting for the mortgage to go through but it keeps showing up as an error.  Do you know what could be causing this and can you help me get the money over.",TRANSFERS
+V0439,I need mastercard as well as visa,CARDS
+V0440,How long do I have to wait for the transfer to be finalized?,TRANSFERS
+V0441,I need assistance completing a transfer. I'm trying to purchase a flat and need the money for the initial mortgage payment. I keep getting an error and the transfer is not going through. What is going on here?,TRANSFERS
+V0442,Why isn't my cheque deposit showing on my account?  I though it would be faster and would like to to look into it and help.,TOPUPS
+V0443,Can you provide information for freezing my card immediately?,FRAUD
+V0444,Is there a way to use a cheque to top up my account?,TOPUPS
+V0445,Where do my funds originate from?,ACCOUNT
+V0446,How do I go about verifying the top-up card?,TOPUPS
+V0447,Can I choose between Mastercard and Visa?,CARDS
+V0448,What are the currencies that are accepted to add money?,CARDS
+V0449,Is there an allowance on cards?,CHARGES
+V0450,I'm not sure what I need to verify my identity.,ACCOUNT
+V0451,I need to report a stolen card,FRAUD
+V0452,Does a US transfer take long,TRANSFERS
+V0453,Is there a way to track the new card you sent me?,CARDS
+V0454,Am I limited on the amount of disposable cards I can possess?,CARDS
+V0455,"My PIN is locked, how do I unlock it?",CARDS
+V0456,My account is showing a double charge.,CHARGES
+V0457,Which merchants accept this card?,CARDS
+V0458,Are you able to delete my account?,ACCOUNT
+V0459,My top up may have been reverted,TOPUPS
+V0460,"I am having a slight problem with my American express in apple play, can you help me fix the problem with top up?",CARDS
+V0461,What are the disposable cards for?,CARDS
+V0462,Dude I put money in the ATM last week but it ain't there! I need the money now figure this out!,TOPUPS
+V0463,How long do transfers take to go though,TRANSFERS
+V0464,Is there a longer processing time for international bank transfers?,TRANSFERS
+V0465,What does it mean if my payment has been reverted?,CHARGES
+V0466,I think someone has hacked my card!,FRAUD
+V0467,Someone might have access to my card!  There are some strange payments showing up on my account.  What do I do?,FRAUD
+V0468,"I'm stuck here at your broken ATM and I don't know what to do next. Asked for 30 pounds, got 10. ATM said I got 30. Something very wrong here and I want my money now!",CASH
+V0469,When do I see my recent refund in my statement,CHARGES
+V0470,I thought that transfers are free. Why was I charged an extra fee?,CHARGES
+V0471,Can I write a cheque to top up?,TOPUPS
+V0472,How can I revert a transaction from this morning?,TRANSFERS
+V0473,Are there any specific cash machines that I have to go to in order to change my PIN?,CARDS
+V0474,How do I order a replacement for stolen card?,FRAUD
+V0475,Why did I get a fee for getting cash?,CHARGES
+V0476,When do I set up my card PIN?,CARDS
+V0477,Can an American resident apply to get a card?,ACCOUNT
+V0478,"Please help me with the amount that i have withdrawn from the ATM today, the ATM has given me wrong sum of amount, and i could see that the app is displaying the greater amount than taken out.",CASH
+V0479,What do I need to do to get my new card which I have requested 2 weeks ago?,CARDS
+V0480,Can I cancel an order if I haven't received the item yet? And how can I get my money back? Please help. Thanks.,CHARGES
+V0481,Why am I unable to transfer money when I was able to before?,TRANSFERS
+V0482,I'm having trouble with proving my identity.,ACCOUNT
+V0483,I was under the impression ATM cash withdrawals were free. Why was I suddenly charged for my most recent ATM transaction?,CHARGES
+V0484,There is a direct debit charge on my account that is not mine.,FRAUD
+V0485,Can I use my card no matter where I go?,CARDS
+V0486,What identification is required to activate my card?,CARDS
+V0487,When can I expect delivery?,CARDS
+V0488,I tried the wrong PIN too many times.,CARDS
+V0489,It looks like a payment I've made hasn't made it through yet.,CHARGES
+V0490,"Why does the ATM continually decline my card? I've tried multiple times on different machines with the same results. I thought I had enough funds for this, so please help me understand why this is happening.",CASH
+V0491,What is the maximum transactions for one disposable card?,CARDS
+V0492,Explain to me how to verify the top-up card.,TOPUPS
+V0493,Why is there a fee when I thought there would be no fees?,CHARGES
+V0494,Why is there an additional fee showing on the statement I received?,CHARGES
+V0495,I used my card to top-up but the money is gone!,TOPUPS
+V0496,My address needs to be changed.,ACCOUNT
+V0497,I did not get all the cash at ATM.,CASH
+V0498,A payment is showing twice. Why is that?,CHARGES
+V0499,How can I create a disposable virtual card?,CARDS
+V0500,Tell me why there is a charge on my cash withdrawl.,CHARGES
+V0501,There is the same transaction showing more than once.,CHARGES
+V0502,Can I use a credit card from the US to top up?,CARDS
+V0503,I did not get the right exchange rate while getting my cash out.,CHARGES
+V0504,Are there any charges for European bank card for top up?,CHARGES
+V0505,"While doing a transfer, it says declined.",TRANSFERS
+V0506,It does not appear that my message went through.,TOPUPS
+V0507,I went tot the ATM earlier today and didn't realize this till now but I did not get all the money I requested.  I believe my account was charged for 100 but I only got 80.  Is there any way we can solve this problem?,CASH
+V0508,How do I transfer funds directly from my credit card?,TOPUPS
+V0509,My card has been stolen what do I do?,FRAUD
+V0510,How do I add my new card to the app?,CARDS
+V0511,Can you explain the transfer fee that I was charged?,CHARGES
+V0512,I tried to get cash out of the ATM but it is taking too long,CASH
+V0513,In what way can I change my PIN and where do I need to be?,CARDS
+V0514,Can you tell me when my card will arrive?,CARDS
+V0515,Why is the payment I made still pending?,CHARGES
+V0516,I could not get the top-up to go through,TOPUPS
+V0517,My daughter would like a card from my account?  Can I do this?,CARDS
+V0518,Why was I denied the option to transfer money to a selected beneficiary?,TRANSFERS
+V0519,Why did my exchange rate change?,CHARGES
+V0520,Are there charges for using a bank card to top up,CHARGES
+V0521,Are you aware of any charges for receiving money?,CHARGES
+V0522,"My card keeps getting declined when I try to use it.  I would like to top-up, but it is not going though.",TOPUPS
+V0523,There is a Direct Debit that looks suspicious.,FRAUD
+V0524,"Show me how to link the new card,",CARDS
+V0525,"I just transferred my friend money, but she hasn't received it yet, and it's been a few hours. Can you tell me when to expect it to go through?",TRANSFERS
+V0526,I need some help figuring out what this strange payment is on my account. It's stays pending and won't go away.,CHARGES
+V0527,I was charged for getting cash.,CHARGES
+V0528,What is the status of my top up?,TOPUPS
+V0529,I just bought an item and would like to stop payment can you tell me if the item has been sent yet?,CHARGES
+V0530,It seems like a transfer is pending.,TRANSFERS
+V0531,How is the exchange rate calculated?,CHARGES
+V0532,How can I find an ATM that accepts this card?,CASH
+V0533,"Although I transferred some money, it has not as of yet, arrived.",TRANSFERS
+V0534,I can't find out how to top-up my account using cash.,TOPUPS
+V0535,I did all that was asked of me and I am rather frustrated. I don't understand why you just won't credit me my money back. I have contacted the seller and nothing has been done. It's been a week!,CHARGES
+V0536,"Hello, I have a pending transaction in my account due to an ATM machine that wasn't working. In any case if the transaction goes through, after how long can I get my money back?",CASH
+V0537,I would like to cancel a transfer...is this possible?,TRANSFERS
+V0538,A false direct debit payment is showing in my app,FRAUD
+V0539,Can I order a card please?,CARDS
+V0540,who should i contact if my refund doesn't go through?,CHARGES
+V0541,How do I get my card PIN?,CARDS
+V0542,i did not get any money but still was charged,CASH
+V0543,I need a second card on this account for my daughter.,CARDS
+V0544,WHAT IS THE REASON FOR THAT,CARDS
+V0545,I forgot my pin and am blocked now. Can I reset it somewhere?,CARDS
+V0546,My transfer's stuck on pending.,TRANSFERS
+V0547,I see some transactions that I don't recognize.  I think someone stole my details.,FRAUD
+V0548,How do I troubleshoot when contactless doesn't work?,CARDS
+V0549,How much can I top up in a day?,TOPUPS
+V0550,There were a couple of payments that I have noticed on my account with my card that I didn't make. Is it possible that somebody else has my card information?,FRAUD
+V0551,Problems with my top up,TOPUPS
+V0552,Does my account have the option to hold multiple currencies?,CHARGES
+V0553,Why was I charged a fee for my card payment?,CHARGES
+V0554,I did not get the item I ordered.  How should I go about this?  Should I just cancel my order or my payment?  Please help me.,CHARGES
+V0555,how soon will my card arrive?,CARDS
+V0556,Is topping up with Apple Pay possible?,CARDS
+V0557,Can you close my account please?,ACCOUNT
+V0558,Why is it taking so long for my pending transaction to post as cleared?,TRANSFERS
+V0559,I have used this account overseas recently. Has there been an increase in fees that I am unaware of?,CHARGES
+V0560,Hey I thought transfers were free.  Why are you charging me?,CHARGES
+V0561,"If I need to cash foreign transfers, how does that work?",CHARGES
+V0562,Can I change my PIN on my phone?,CARDS
+V0563,Help me change my PIN.,CARDS
+V0564,I think I was charged double for something I bought - how long should I wait before reporting this?,CHARGES
+V0565,I haven't been able to complete any transactions on my card today. Do you know what's wrong?,CARDS
+V0566,How would I change my details?,ACCOUNT
+V0567,"I topped up last night but don't have any funds, why not?",TOPUPS
+V0568,Can I get a disposable card?  How many can I have?  How often can I use them?,CARDS
+V0569,I made a transfer recently but it has not changed on my dashboard.,TRANSFERS
+V0570,How do I know if my top up worked?,TOPUPS
+V0571,How do I withdraw money?,CASH
+V0572,I want to open an account for my child.,ACCOUNT
+V0573,i didnt put that money in my account,FRAUD
+V0574,Please could you give me a refund,CHARGES
+V0575,I can't access my account.,ACCOUNT
+V0576,Could you please tell me how to activate my new card?,CARDS
+V0577,"My identity isn't being accepted, what should I do?",ACCOUNT
+V0578,How long is the transfer?,TRANSFERS
+V0579,I see an unfamiliar payment on my statement.,FRAUD
+V0580,What's the time frame normally for a UK account transfer? I just made one and it's not showing up anywhere. I want to be sure that everything is good.,TRANSFERS
+V0581,Are physical card available?,CARDS
+V0582,What type of card can I get?,CARDS
+V0583,If I make a mistake can I cancel the transaction?,TRANSFERS
+V0584,When should I expect to receive my card?,CARDS
+V0585,"When traveling, is it possible for it to add money at specific time intervals?",TOPUPS
+V0586,Can you find out why my credit card didn't process payment? It was declined for top up so what's the deal?,TOPUPS
+V0587,The ATM ate my card; how do I get a new one?,CASH
+V0588,Am I able to use Apple Pay?,CARDS
+V0589,How can I request cash back? The ATM just gave me a different amount than what I've been actually charged though...,CASH
+V0590,top up is still pending,TOPUPS
+V0591,Does it cost anything to buy something from another country? Like is there going to be hidden transfer fees or currency conversion fees?,CHARGES
+V0592,"Is there something wrong with my card payment? It's been pending a really, really long time.",CHARGES
+V0593,My card payment doesn't work.,CARDS
+V0594,Why is my card payment still pending? It should have gone through already.,CHARGES
+V0595,I was spending cash with my card and got a fee.,CHARGES
+V0596,I would like to know how my friend would be able to send me money,TRANSFERS
+V0597,I made a purchase but the exchange rate is wrong?,CHARGES
+V0598,Can I have more than 2 disposable cards?,CARDS
+V0599,"My card couldn't complete a transfer, why?",TRANSFERS
+V0600,How do I top-up automatically?,TOPUPS
+V0601,Is identity verification required for me to use my account?,ACCOUNT
+V0602,Where do I find PIN for my card?,CARDS
+V0603,I can't get the top-up to work! What's going on here.,TOPUPS
+V0604,What are the charges for recieving SEPA transfers?,CHARGES
+V0605,Some cash withdrawal that I didn't make showed up in the app.,FRAUD
+V0606,Why wont the ATM give me cash?,CASH
+V0607,What do I do if my Google pay top up isn't working?,CARDS
+V0608,My card is due to expire,CARDS
+V0609,I need to exchange a currency - can I do that here?,CHARGES
+V0610,"It's declining my transfers. Normally this works, but my card is being declined now and I've tried more than once.",TRANSFERS
+V0611,Can I exchange from USD to GBP?,CHARGES
+V0612,The atm wouldn't give out cash,CASH
+V0613,"I have a disposable card, how many transactions can I make?",CARDS
+V0614,I have money in a foreign account that I want to send to this account.,TRANSFERS
+V0615,How do I get a spare card?,CARDS
+V0616,What to do if my card is about to expire?,CARDS
+V0617,I can't log in,ACCOUNT
+V0618,An extra pound was charged!,CHARGES
+V0619,Does the PIN come under separate cover?,CARDS
+V0620,Can I get some help to get me card activated?,CARDS
+V0621,Why has my transfer not arrived yet?,TRANSFERS
+V0622,How can I trade currencies with this app?,CHARGES
+V0623,I made a transfer from France a couple days ago and don't see the transaction yet. How long does an international transfer take?,TRANSFERS
+V0624,How old does my daughter need to be to have her own account?,ACCOUNT
+V0625,"lost my phone, what is account security?",FRAUD
+V0626,Is there a reason my new card hasn't arrived?,CARDS
+V0627,"Hey, I'm buying a flat and I need my mortgage to go though. However, every time I check I get an error message. Is there any way you can help me with this transfer.",TRANSFERS
+V0628,I transferred some cash and it didn't arrive,TRANSFERS
+V0629,"If US cards have a top up charge, what is it?",CHARGES
+V0630,Why did I have to pay extra because I paid with my card?,CHARGES
+V0631,I have no more money in my account.  Is there a way to do a bank transfer to put money into my account?,TRANSFERS
+V0632,the transfer to an account wasn't allowed is there any other way for me to do it,TRANSFERS
+V0633,Can I cancel a transaction?,TRANSFERS
+V0634,"I'm really concerned because I only made one transaction, but it's appearing multiple times.",CHARGES
+V0635,Why was I charged a fee when making this transfer when I shouldn't have been?,CHARGES
+V0636,how long does it take to reflect in my balance a top up,TOPUPS
+V0637,"Please help! I was looking at my account and saw a transaction with a seller I don't remember. Is it possible for you to track the sale, because I really don't think I made a payment to them.",FRAUD
+V0638,What are the steps I need to take to cancel a transaction?,TRANSFERS
+V0639,Can i receive transfers from my employer this way?,TRANSFERS
+V0640,I need to know what is going on. I'm attempting to purchase a flat and need the money to pay on my initial mortgage payment. I'm only getting an error. Can you find out what's going on and help in making the transfer?,TRANSFERS
+V0641,Is payment required to get a card of my own?,CARDS
+V0642,"I was out today looking forward to paying with my brand new card, turns out the payment just kept getting declined. This is pretty sad, what's going on?",CARDS
+V0643,what is the average wait for transfers,TRANSFERS
+V0644,I have a card that was deactivated can I reactivate it?,CARDS
+V0645,"I was abroad and needed some cash, but I think the wrong exchange rate was applied to the transaction.",CHARGES
+V0646,Does my top up and apple pay work together?,CARDS
+V0647,Can you explain why my payment was charged a fee?,CHARGES
+V0648,Why is my transaction taking so long to complete?,TRANSFERS
+V0649,The ATM didnt return my card!,CASH
+V0650,I entered the pin incorrectly too many times and now it is blocked. Can you help?,CARDS
+V0651,I haven't gotten my credit card in the mail.,CARDS
+V0652,Is there a charge to use a Top up card in the US?,CHARGES
+V0653,Why has my top-up been returned to my account?,TOPUPS
+V0654,Do I have to pay more for exchanges?,CHARGES
+V0655,I have an unknown charge.,FRAUD
+V0656,Why do some of my payments have fees?  I don't understand.,CHARGES
+V0657,i would like to dispute a direct debit payment,FRAUD
+V0658,I found a charge on my debit that I did not make.,FRAUD
+V0659,Is there a maximum for top-ups?,TOPUPS
+V0660,I want to know how to transfer money with my credit card,TOPUPS
+V0661,How do I actually obtain a card myself?,CARDS
+V0662,Is topping up with cash allowed?,TOPUPS
+V0663,How can I request cash back? The ATM just gave me the wrong amount that I've been charged though...,CASH
+V0664,Do international transfers take longer?? I made a transfer from France 2 days ago but it's still not there yet...,TRANSFERS
+V0665,How long does it take for my payment to process?,CHARGES
+V0666,How can I look at where my available cash is coming from?,ACCOUNT
+V0667,I made a cash withdrawal and it is still listed as a pending transaction.,CASH
+V0668,Can I get a card if I don't reside in the UK?,ACCOUNT
+V0669,I saw a fee on my receipt from withdrawing money while shopping earlier.  Is there supposed to be a fee for this type of transaction?,CHARGES
+V0670,How does my top-up got cancelled?,TOPUPS
+V0671,Why couldn't I transfer funds to my beneficiary?,TRANSFERS
+V0672,I was just going over my transactions for the past couple of months and noticed a large type charge that I know I did not make. Even though it's been a while can I please still dispute this?,FRAUD
+V0673,How is the current exchange rate?,CHARGES
+V0674,Help me verify my identity.,ACCOUNT
+V0675,How much does it cost to exchange my balance into a foreign currency?,CHARGES
+V0676,How many incorrect attempts cause card to be blocked?,CARDS
+V0677,Can I receive my salary with this in another currency?,TRANSFERS
+V0678,Is it possible to purchase more physical cards with my account?,CARDS
+V0679,I have cancelled payments to this card.,CHARGES
+V0680,Is there a limit to using a disposable virtual card?,CARDS
+V0681,I have yet to receive the cash I added to my account this morning.,TOPUPS
+V0682,How come there is an extra fee on my statement?,CHARGES
+V0683,Will this card work all over the world?,CARDS
+V0684,There is a charge for an additional pound.,CHARGES
+V0685,There was an unexpected fee for my cash withdrawal!,CHARGES
+V0686,Can I choose my card scheme?,CARDS
+V0687,"I have an account at another bank, but I want to transfer some of the money to my account here.
+.",TRANSFERS
+V0688,What is the basis of your exchange rates?,CHARGES
+V0689,why has a transaction to a friend been delayed?,TRANSFERS
+V0690,Where is the verification code display?,TOPUPS
+V0691,I'm having problems making a transfer to another account. I keep getting a declined message. I know that the information I'm putting in is accurate because I have checked it more than once.,TRANSFERS
+V0692,Do you have an auto-top function and how do I use it if so?,TOPUPS
+V0693,What forms of ID do you need for identity verification?,ACCOUNT
+V0694,I topped up and now my money is not there anymore! What happened to it?,TOPUPS
+V0695,I deposited cash but it isn't showing up in my account,TOPUPS
+V0696,Can I make a contactless payments?,CARDS
+V0697,"Hello, I have a question concerning an unfamiliar fee that I notice on my account. I see that you guys charge for ATM withdrawal. Never notice this fee until now. Can you please explain?",CHARGES
+V0698,Is it possible to get a disposable virtual card as well?,CARDS
+V0699,Why has another fee been placed on my statement?,CHARGES
+V0700,What does it cost to receive a SEPA transfer?,CHARGES
+V0701,"I want to get some cash from the ATM using my card but I dont want to be charged any fees. Ive taken some money out before with no fees, but recently Ive been getting charged. Why?",CHARGES
+V0702,The exchange rate for me was wrong when I was abroad.,CHARGES
+V0703,"I need my card topped up,",TOPUPS
+V0704,Is there a reason my payment is still pending?,CHARGES
+V0705,There was an extra charge when I used my card,CHARGES
+V0706,"For the identity check, do I need any kind of documentation?",ACCOUNT
+V0707,My new card needs activating.,CARDS
+V0708,"Can my daughter also have a card issued in her name, but linked to my account?",CARDS
+V0709,I want to make an online purchase but I don't want to use my credit card. Can you tell me how a disposable virtual card works and where I can apply for one?,CARDS
+V0710,What is the estimated date for delivery to US?,CARDS
+V0711,Editing my personal details,ACCOUNT
+V0712,how do I get my card to show in the app?,CARDS
+V0713,"i needed money for a night out with the girls but i was declined, why?",CASH
+V0714,How can I exchange currencies using your app?,CHARGES
+V0715,My Google pay top up isn't working. Help.,CARDS
+V0716,I got billed an extra pound!,CHARGES
+V0717,Why am i being charged for withdrawing cash funds?,CHARGES
+V0718,Is there a Mastercard ATM nearby?,CASH
+V0719,My statement indicates I made a payment to an unfamiliar merchant.,FRAUD
+V0720,can my husband open an account and transfer money,TRANSFERS
+V0721,Could I get a MasterCard and Visa from you?,CARDS
+V0722,How much more do you charge for currency exchange?,CHARGES
+V0723,"I have been waiting for my transfer, shouldn't it be here already?",TRANSFERS
+V0724,I need to cancel a transaction on my debit card.,FRAUD
+V0725,I got an unexpected charge on my transfers. How can I correct this?,CHARGES
+V0726,I didn't get all the money I asked for,CASH
+V0727,Do you accept any card and currency?,CARDS
+V0728,How much does it cost for additional cards?,CARDS
+V0729,What is the process when my card is due to expire?,CARDS
+V0730,Are there limits to businesses that will accept this card?,CARDS
+V0731,what is the cost for exchanging currencies?,CHARGES
+V0732,My PIN has been blocked.,CARDS
+V0733,I swear that there are 2 payments on the app that I didn't make.  Could my card me stolen?  Please advise what I should do.,FRAUD
+V0734,you got the exchange rate wrong for my cash withdrawal,CHARGES
+V0735,"My transfer did not work, what was the reason?",TRANSFERS
+V0736,What is the appropriate age for my child to be able to open an account?,ACCOUNT
+V0737,"phone is at a hotel, can i still use app",FRAUD
+V0738,I have a duplicate charge,CHARGES
+V0739,Is currency exchange possible?,CHARGES
+V0740,Any chance of getting the card outside the UK?,ACCOUNT
+V0741,What is the present state of the exchange rate?,CHARGES
+V0742,Why was the price higher when I paid with my card?,CHARGES
+V0743,"Hi, I am unable to see transaction in my account which i made couples of hours ago from my UK account. Please help me in this.",TRANSFERS
+V0744,What is this extra fee while I was doing a transfer?,CHARGES
+V0745,What does it mean if it says my card payment has been cancelled?,CHARGES
+V0746,maximum how many days get the courier?,CARDS
+V0747,Please delete this account.,ACCOUNT
+V0748,My card still hasn't been delivered,CARDS
+V0749,virtual card won't work for me,CARDS
+V0750,What is the maximum for auto top-up?,TOPUPS
+V0751,I have a cash withdrawal that I do not recognise.,FRAUD
+V0752,Why hasn't my cheque processed?,TOPUPS
+V0753,What fiat currencies are used with holdings and exchanges?,CHARGES
+V0754,Can I have it delivered on the date I need it delivered?,CARDS
+V0755,I need to make my card PIN a different number,CARDS
+V0756,I can't recognise this Direct Debit payment.,FRAUD
+V0757,"Why won't you take my transfer, I keep getting an error message.",TRANSFERS
+V0758,"Okay, I found my card, can I put it back in the app?",CARDS
+V0759,what is the fee for a transfer into my account,CHARGES
+V0760,I have a new card and need to activate it,CARDS
+V0761,"my phone was taken yesterday, what should I do about my account?",FRAUD
+V0762,I would really like a physical card.,CARDS
+V0763,Can I get a card in the US?,ACCOUNT
+V0764,What documents do I need for the identity check?,ACCOUNT
+V0765,Why would I be charged an extra fee while doing a transfer?,CHARGES
+V0766,"I'm going on a trip soon and I needed to convert my Russian ruble to UK pounds, but when I did, your company charged me above the exchange rate. Did you mess up my transaction?",CHARGES
+V0767,I was charged for the same thing twice,CHARGES
+V0768,If I top up using a European card is there a charge?,CHARGES
+V0769,I just saw a fee on my account. When do these get charged?,CHARGES
+V0770,"i need a refund from you because the merchant is refusing, can you do that?",CHARGES
+V0771,Why am I being charged to make cash withdrawals? I thought they were supposed to be free!,CHARGES
+V0772,"I found the card that I thought I lost, and I would like to reactivate it.",CARDS
+V0773,Help! I need to transfer something to China.,TRANSFERS
+V0774,What is the age requirement?,ACCOUNT
+V0775,"I thought I knew my password but I guess I was wrong, what can I do now?",ACCOUNT
+V0776,The exchange rate that was applied for an international purchase was wrong.,CHARGES
+V0777,I couldn't pay with card in a shop,CARDS
+V0778,Why did my payment go back to my account when I bought something?,CHARGES
+V0779,My contactless payments don't work.,CARDS
+V0780,How do I use bank transfer to top up my account?,TRANSFERS
+V0781,I haven't received the cash from the check I deposited.,TOPUPS
+V0782,"There is an extra charge on my account I didn't authorise, it's just £1, what is it?",CHARGES
+V0783,"I need a hand here, I need to top up cash.",TOPUPS
+V0784,There is payment showing that I didn't do.,FRAUD
+V0785,do I need to verify my identity before I can use my card?,ACCOUNT
+V0786,why have i not got my new card?,CARDS
+V0787,Am I allowed to change my PIN anywhere?,CARDS
+V0788,Are visa and mastercard accepted,CARDS
+V0789,"I withdrew money from an ATM today, and now my account is showing a different amount than what I withdrew. I checked the amount the ATM gave me, and it looks like it gave me the wrong amount of money. What is the best thin for me to do to get this fixed?",CASH
+V0790,I was charged multiple times for one transaction.,CHARGES
+V0791,my phone has been stolen by someone,FRAUD
+V0792,"How long does a transfer from a UK account take? I just made one and it doesn't seem to be working, wondering if everything is okay",TRANSFERS
+V0793,My card shows a cash withdrawal I don't recognize.,FRAUD
+V0794,I can't use my virtual disposable card,CARDS
+V0795,What steps do I do to transfer money using my credit card?,TOPUPS
+V0796,"Why, when paying with the card, was I charged an extra fee?",CHARGES
+V0797,"I would like some more physical cards, what is my limit?",CARDS
+V0798,I returned an item but don't see it on my account?,CHARGES
+V0799,I bought something and already paid for it but now I don't see it.,CHARGES
+V0800,Why was I charged twice for the same transaction?,CHARGES
+V0801,I can't seem to be able to use my card,CARDS
+V0802,Is there a fee for a cash withdrawal?,CHARGES
+V0803,Please tell me the limit to topping-up.,TOPUPS
+V0804,Is there a way to undo a transaction?,TRANSFERS
+V0805,I still have not received an answer as to why I was charged $1.00 in a transaction?,CHARGES
+V0806,When will I receive my card?,CARDS
+V0807,I would like to cancel my purchase.,CHARGES
+V0808,My beneficiary didn't receive my transfer,TRANSFERS
+V0809,"My salary is in GBP, is this something I need to configure?",TRANSFERS
+V0810,"I'd like to get a Visa card, please.",CARDS
+V0811,I need my card immediately.,CARDS
+V0812,i didnt do this charge,FRAUD
+V0813,Can you tell me what countries you offer support for?,ACCOUNT
+V0814,My card didn't work at the ATM in Notting Hill.  Is my card working?,CASH
+V0815,My wallet got stolen a couple hours ago and now I've seen there already is a withdrawal. Help this is absolutely urgent I don't want to loose more money,FRAUD
+V0816,Can you please explain why my transfer failed?,TRANSFERS
+V0817,"I lost my card, what do I do now?",FRAUD
+V0818,Why would a transfer to a beneficiary not go through?,TRANSFERS
+V0819,Whats the limit on my top up,TOPUPS
+V0820,Can I exchange an item for a refund?,CHARGES
+V0821,"My money has disappeared. I had recently added money in, and saw it was there and went through. Now it's gone. What is happening?",TOPUPS
+V0822,How do I get a disposable virtual card as well?,CARDS
+V0823,"I have received my statement but I do not see my refund, why is that?",CHARGES
+V0824,I used my card and there was a fee,CHARGES
+V0825,Why would a cash withdrawal still be pending?,CASH
+V0826,"I really wanted to buy something online but seems the card is not working as the payment suddenly came back! What's going on here, I've been trying for a good week or two.",CHARGES
+V0827,"I've just made a money transfer to the wrong account, I need to stop the money from being moved as it may be going to someone I don't know.  Please can you help?",TRANSFERS
+V0828,"Hello. I bought an item a while ago, and have since requested a refund.  However, upon checking my online statements, it seems that I haven't been issued a refund yet.  How can this be remedied?",CHARGES
+V0829,how much for topping up by card?,CHARGES
+V0830,I tried to get cash in the ATM but it was not approved,CASH
+V0831,I used my card the other day to get cash from an ATM and was charged an extra fee. I don't understand why I am being charged a fee all of a sudden. I thought it was free to withdraw from an ATM?,CHARGES
+V0832,"I am traveling, what can I do to set up auto top-up?",TOPUPS
+V0833,What ATM machines allow this card?,CASH
+V0834,The transfer that I was trying to complete was declined. What was the cause?,TRANSFERS
+V0835,Explain the card PIN to me.,CARDS
+V0836,Do currency exchanges cost extra?,CHARGES
+V0837,What are the benefits of a disposable card?,CARDS
+V0838,I sent a payment but it isn't showing up in the app,TRANSFERS
+V0839,Can you please explain disposable virtual cards for me?,CARDS
+V0840,I transferred some money but the balance stayed the same.,TRANSFERS
+V0841,Which currencies do you handle?,CARDS
+V0842,How do the foreign exchange rates work?,CHARGES
+V0843,Let me know when you charge extra for payments please. I just checked the app earlier when I saw that there was an additional fee on one of the payments that I wasn't warned about before.,CHARGES
+V0844,Can I use app to reset PIN attempts?,CARDS
+V0845,How to order a virtual card,CARDS
+V0846,My transfer was not approved,TRANSFERS
+V0847,Can I use google play as my primary app to Top up?,CARDS
+V0848,"Help! I'm missing money, I deposited a cheque but its not showing on my balance.",TOPUPS
+V0849,There is a payment made with my card that I don't recognize at all.,FRAUD
+V0850,Do I have to go into the bank to change my PIN?,CARDS
+V0851,How do I set up an account for my children?,ACCOUNT
+V0852,I have a charge I did not make.,FRAUD
+V0853,Estimated time arrival for transfers?,TRANSFERS
+V0854,I'm still waiting for a money transfer to show.,TRANSFERS
+V0855,I need to change a transfer.,TRANSFERS
+V0856,There are some charges that I don't recognize.  It happened days ago.  Can I get these charges back?  Should I cancel my card?,FRAUD
+V0857,Will there be any fees for top ups?,CHARGES
+V0858,"Please, I need your help as to whether or not you have money for a large refunded purchase I made. I requested it some time ago from the seller, but nothing is showing up.",CHARGES
+V0859,Will you tell me how I am supposed to use the disposable cards?,CARDS
+V0860,Do I get an actual card?,CARDS
+V0861,what is this fee for transfering,CHARGES
+V0862,"If I order a new card, how much will it be and how long will it take me to get it?",CARDS
+V0863,I want to terminate my account,ACCOUNT
+V0864,"My PIN is unlocked, what do I do?",CARDS
+V0865,Can I automatically top-up when traveling?,TOPUPS
+V0866,Can I cancel a transfer I made,TRANSFERS
+V0867,What currency can I use to pay for a top up?,CARDS
+V0868,Does the app allowing exchanges between USD and GBP,CHARGES
+V0869,How long does it take for a payment to change from pending?,CHARGES
+V0870,What is the process for getting an actual physical card?,CARDS
+V0871,What all is needed for the identity verification?,ACCOUNT
+V0872,My account says a withdrawal is pending - why can't I take cash out of the ATM?,CASH
+V0873,Can I top-up any amount?,TOPUPS
+V0874,How long does it take for a transfer to post,TRANSFERS
+V0875,Is there a way for me to check my balance?,ACCOUNT
+V0876,How long does it take for a top-up?,TOPUPS
+V0877,What should I do if the atm eats my card?,CASH
+V0878,When I'm traveling is it possible to add money automatically at certain time points?,TOPUPS
+V0879,I am confused about your fee structure and was disappointed to see a fee for my transfer.,CHARGES
+V0880,Why is there an identify check?,ACCOUNT
+V0881,where can I see who sent me funds,ACCOUNT
+V0882,"I want to reactivate my card, I thought I had lost it but I found it.",CARDS
+V0883,A couple weeks ago there was a debit taken from my account from a transaction I don't recall. Is it possible to trace this transaction to make sure I'm not being scammed?,FRAUD
+V0884,"There has been an unusual withdrawal from my account, can you help?",FRAUD
+V0885,"I'm currently not in possession of my phone, is it still possible to go about things normally without access to the app?",FRAUD
+V0886,Can I get a physical card,CARDS
+V0887,Did you deactivate my card it's not working anymore,CARDS
+V0888,My salary is in GBP - what should I do?,TRANSFERS
+V0889,Why does my top-up get cancelled?,TOPUPS
+V0890,Why does a top- up need to be verify?,TOPUPS
+V0891,"Hi, I have an apple watch. How do I use it to top up my card?",CARDS
+V0892,I was charged a fee with my cash withdrawal that I shouldn't have been charged.,CHARGES
+V0893,Can you tell me how to get my card on the app?,CARDS
+V0894,"My card payment reverted back, I think.",CHARGES
+V0895,Can I get a new card in China?,CARDS
+V0896,Why would my card payment be reverted?,CHARGES
+V0897,I want to apply for a Visa card.,CARDS
+V0898,What currency can I use to add money?,CARDS
+V0899,"I seem to have a problem here, I bought something about a 2 weeks ago and just now received the payment back into my account and I've already received the item. Can you tell me what is going on here?",CHARGES
+V0900,What time will a transfer from the US take?,TRANSFERS
+V0901,What do I do if I can't access my passcode?,ACCOUNT
+V0902,Why have I been charged more than once for the same transaction?,CHARGES
+V0903,Can you help me activate my card,CARDS
+V0904,What are the top up fees for using an European bank card?,CHARGES
+V0905,Shouldn't my new card be here by now?,CARDS
+V0906,When can I use money sent to my account?,TRANSFERS
+V0907,My card wants to be topped what do you guys support?,CARDS
+V0908,Do all businesses take this card?,CARDS
+V0909,How can I know where did my funds come from?,ACCOUNT
+V0910,What is the reason a transfer shows as pending?,TRANSFERS
+V0911,What do I do if my PIN was blocked?,CARDS
+V0912,What age do you have to be?,ACCOUNT
+V0913,Why is a transaction still pending?,CASH
+V0914,why wont my american express work to add money,CARDS
+V0915,I had the wrong exchange rate applied to some cash I got abroad.,CHARGES
+V0916,My disposable virtual card got rejected,CARDS
+V0917,how to change name on account,ACCOUNT
+V0918,I transferred some funds but I don't see it,TRANSFERS
+V0919,I'm still waiting on my new card to be delivered!,CARDS
+V0920,How do I revert a transaction?,TRANSFERS
+V0921,Does it cost me to add cash?,CHARGES
+V0922,The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.,CHARGES
+V0923,My card is about to expire. What do I need to do to keep using my card?,CARDS
+V0924,What could possibly be the cause of my failed transfer?,TRANSFERS
+V0925,My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.,CARDS
+V0926,"I received my card, how do I get it to work in the app?",CARDS
+V0927,I need to cancel a payment. Something i purchased a while ago still has not arrived and i'm not going to pay them if they won't send me what I purchased.,CHARGES
+V0928,I was trying to purchase some crypto and the app won't allow me to do it. What's the deal with this? I really wanted to complete the exchange.,TRANSFERS
+V0929,Can i have the item refunded?,CHARGES
+V0930,What are the acceptable currencies for adding funds?,CARDS
+V0931,when i travel can it top up automatically,TOPUPS
+V0932,The app is showing a direct debit payment that I never made,FRAUD
+V0933,How do I add an existing card to the app?,CARDS
+V0934,How do I re-order a damaged card?,CARDS
+V0935,"I Submitted a cheque couple of days ago, nothing happened to my account yet.What could be the possible issue?",TOPUPS
+V0936,Can i have a virtual card?,CARDS
+V0937,My card would not work at a shop.,CARDS
+V0938,Why is it necessary to verify the top up?,TOPUPS
+V0939,What needs to be done to activate and use a card?,CARDS
+V0940,I need a refund on a direct debit that shows in the app because I did not make it.,FRAUD
+V0941,I moved and would like to change my address.,ACCOUNT
+V0942,How long will it take for my money to be deposited?,TOPUPS
+V0943,"I traded some of my money from my native country into an ATM to exchange for foreign currency, and the money I received was a different equating amount!",CHARGES
+V0944,I think I forgot my passcode,ACCOUNT
+V0945,My foreign currency exchange has been applied incorrectly.,CHARGES
+V0946,I think someone may be using my card.,FRAUD
+V0947,What top up charges are there for US cards?,CHARGES
+V0948,I made a transfer into my account and now I need to cancel it,TRANSFERS
+V0949,Why did the bank reject my transfer?,TRANSFERS
+V0950,I am not receiving the correct exchange rate on my card.,CHARGES
+V0951,There's an error in regards to the exchange rate for an item I bought.,CHARGES
+V0952,How can you transfer my salary to my correct currency?,TRANSFERS
+V0953,What caused my transfer to fail?,TRANSFERS
+V0954,My Virtual card was rejected for a car rental. Why?,CARDS
+V0955,What are the various currencies and cards that you offer support for?,CARDS
+V0956,Why are fees charged for cash withdrawals? I went to withdraw some money earlier today after shopping. There's a new fee that there.,CHARGES
+V0957,I  see an extra 1£ charge on my app. Why did It charge me extra?,CHARGES
+V0958,Is my country's currency supported by your system?,CHARGES
+V0959,I need to transfer funds from China and quick expedition is crucial. Approximately how long does it take for a transfer from China to go through?,TRANSFERS
+V0960,I have a question regarding the PIN of the card?,CARDS
+V0961,It seems that the rate I got is incorrect.,CHARGES
+V0962,"I want to reactivate my card, I thought I had lost it but found it again in my jacket this morning.",CARDS
+V0963,"Help, I was charged twice!",CHARGES
+V0964,The app is having trouble verifying my identity.,ACCOUNT
+V0965,A payment on my statement is wrong.,FRAUD
+V0966,How can I top up with Google play?,CARDS
+V0967,What is your currency exchange fee?,CHARGES
+V0968,My transaction went through but I was charged a fee. Why?,CHARGES
+V0969,I wanted to know about a pending dollar that is on my statement.,CHARGES
+V0970,My account was charged a fee. When did you start charging extra for card payments?,CHARGES
+V0971,When are you going to transfer the money?,TRANSFERS
+V0972,Please explain the fee on a transfer I made.,CHARGES
+V0973,How can I unblock my PIN?,CARDS
+V0974,I want to use cash to top up.,TOPUPS
+V0975,"I have done a transfer within the country a couple days ago, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that several times already.",TRANSFERS
+V0976,I would like to edit my personal information .,ACCOUNT
+V0977,Why does my account show as pending a cash withdrawal from the ATM that I have already made?,CASH
+V0978,how to get virtual card,CARDS
+V0979,Please provide details on how to top up my account using transfer option,TRANSFERS
+V0980,Why is there a cash withdrawal I didn't make?,FRAUD
+V0981,When do I get my PIN?,CARDS
+V0982,Your foreign exchange rate is wrong.,CHARGES
+V0983,"My withdrawal is pending, why?",CASH
+V0984,"My son has just turned 13, is he old enough for an account?",ACCOUNT
+V0985,What ATMs can I use my card?,CASH
+V0986,Are there virtual cards,CARDS
+V0987,"I received my Virtual card information, but was unable to use it to make a purchase. Why did this happen and what can I do?",CARDS
+V0988,"My money's disappeared from my account! I topped up the other day and it was there, but now it's not. Help?",TOPUPS
+V0989,Can I make transfers before my identity verification?,ACCOUNT
+V0990,Why isn't my pending transfer finished?,TRANSFERS
+V0991,Is there any way to know how the transaction got on my account?,FRAUD
+V0992,I transferred some money but it is not here yet,TRANSFERS
+V0993,My source of funds need verification.,ACCOUNT
+V0994,Is there a fee for exchanging currency?,CHARGES
+V0995,I want to find out what happened to my new card?,CARDS
+V0996,"daughter needs card, how do i add her",CARDS
+V0997,How much does it cost to get more cards?,CARDS
+V0998,Why was a fee added to my bill when I used my card?,CHARGES
+V0999,The app does not know it is me.,ACCOUNT
+V1000,Can you tell me how to get a disposable virtual card?,CARDS
+V1001,The app reverted after I topped-up,TOPUPS
+V1002,I would like my card activated.,CARDS
+V1003,Can you tell me when the transfer will be completed?,TRANSFERS
+V1004,I wasn't able to do a transfer to an account,TRANSFERS
+V1005,Why is the transaction to my friend still pending?,TRANSFERS
+V1006,I need to cancel my recent transfer quickly since I made a mistake. Please help before it goes through.,TRANSFERS
+V1007,My card seems to not be working at all.,CARDS
+V1008,I have a payment that is still pending,CHARGES
+V1009,How many times can I auto top-up?,TOPUPS
+V1010,Is there a reason my new card hasn't arrived yet?,CARDS
+V1011,I need to transfer money to my account from another bank,TRANSFERS
+V1012,I don't think I made this transaction on my statement,FRAUD
+V1013,"my card details could be stolen, as i didnt make these transactions",FRAUD
+V1014,Will I be charged any fee for receiving money?,CHARGES
+V1015,It appears my top-up is still pending.,TOPUPS
+V1016,I wasn't applied the correct exchange rate when getting cash,CHARGES
+V1017,"If I don't live in the UK, can I get a card?",ACCOUNT
+V1018,I did not get the right amount of cash from the ATM.,CASH
+V1019,My card was refused,CARDS
+V1020,How can I get cash back? The ATM just gave me the wrong amount that I've been actually charged though...,CASH
+V1021,Is it possible to transfer money to my credit card?,TOPUPS
+V1022,How do I order another card?,CARDS
+V1023,"My American express works with my apple pay, why is top up not working?",CARDS
+V1024,There's a card payment I didn't make,FRAUD
+V1025,Why do you need me to do an identity check?,ACCOUNT
+V1026,There was a charge applied when I used my card.,CHARGES
+V1027,How do I go forth on transferring a sum of money from one account to another?,TRANSFERS
+V1028,This exchange rate on my purchase is wrong.,CHARGES
+V1029,My identity verification isn't working,ACCOUNT
+V1030,I see a direct debit payment on my statement that wasn't me,FRAUD
+V1031,"I have a transfer from the US, How long is the wait?",TRANSFERS
+V1032,I would like to change my personal details.,ACCOUNT
+V1033,"What did you do with my money??? I just topped up, I saw the money was there, but now it's gone!! What did you do with it?",TOPUPS
+V1034,Where can I check out the source of available funds in my account?,ACCOUNT
+V1035,What is the proper way to activate a card?,CARDS
+V1036,Why doesn't it work when I use American Express to try to add money to my account?,CARDS
+V1037,I have been charged an extra pound!,CHARGES
+V1038,I have a cash withdrawal that I don't recognize.,FRAUD
+V1039,I need to get visa and mastercard,CARDS
+V1040,Why did it cost money to transfer funds?,CHARGES
+V1041,What do I do to verify a top-up?,TOPUPS
+V1042,I found my old card. Can I link it back into the app?,CARDS
+V1043,A transfer was not allowed to an account.,TRANSFERS
+V1044,"I was blocked by using the wrong pin too many times, can you help me?",CARDS
+V1045,"the product is not working, can I get a refund?",CHARGES
+V1046,My cash withdrawal was declined.  Why?,CASH
+V1047,How long is the wait for a money transfer to show up?,TRANSFERS
+V1048,Is there a fee for sending out more cards?,CARDS
+V1049,The exchange rate is incorrect for something I bought,CHARGES
+V1050,Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.,CASH
+V1051,"I was using foreign currency at an ATM, but the rate was typed in wrong.",CHARGES
+V1052,can i create my own pin right away,CARDS
+V1053,The ATM machine ate my card.,CASH
+V1054,why hasn't my cash arrived yet from my cheque?!,TOPUPS
+V1055,The exchange rate for my withdrawal was wrong.,CHARGES
+V1056,There is a payment showing as pending and hasn't posted for a few days.  When will it post?,CHARGES
+V1057,I must make a transfer from China and it is urgent. How long before the transfer is complete?,TRANSFERS
+V1058,I need someone to assist me with explaining how much I can top-up.,TOPUPS
+V1059,Hello I changed my mind and really need a refund on something I bought recently. Can you please cancel the transaction and get me my money back. Please it's urgent.,CHARGES
+V1060,Where can I find an ATM?,CASH
+V1061,if im not using my account should i close it or just let it sit,ACCOUNT
+V1062,Will my pin number be sent with my card?,CARDS
+V1063,My purchases from this morning are showing up as payment pending. Can you tell me why?,CHARGES
+V1064,I was so embarrassed. Why didn't my payment clear?,CARDS
+V1065,"Hello. How long does it usually take to transfer money to another country? I've made sure all the information is correct, but the transfer still says that it's ""pending.""",TRANSFERS
+V1066,What is the procedure for me to get more cards on my account?,CARDS
+V1067,Does this app exchange currencies?,CHARGES
+V1068,I want to get a Visa,CARDS
+V1069,My top up isnt working,TOPUPS
+V1070,Where can I use this card?,CARDS
+V1071,I would like to receive a refund for something I bought.,CHARGES
+V1072,"You can activate your card in a few seconds by going to account, hitting activate, and just following the directions.",CARDS
+V1073,Why hasn't payment gone through yet?,CHARGES
+V1074,Can you explain why the ATM is giving me less money than what I asked for?,CASH
+V1075,I have to verify my identity. What do I need to do?,ACCOUNT
+V1076,"I'm trying to make a payment to my new landlord. Even though the payment was sent a few days ago, it isn't clearing on their side. Can you verify that payment has been made?",TRANSFERS
+V1077,Do you have a list of cards and currencies you support?,CARDS
+V1078,Is it possible to order a card?,CARDS
+V1079,I received my salary in the wrong currency. How do I change this?,TRANSFERS
+V1080,I'm not sure how disposable virtual cards work. Please help.,CARDS
+V1081,Why is my cash deposit not in my account?,TOPUPS
+V1082,What flat currencies do you support for holding and exchange?,CHARGES
+V1083,I checked my account today and saw that I was charged an extra pound that I did not spend.,CHARGES
+V1084,I would like to link my card to my account.,CARDS
+V1085,What amount can I top-up?,TOPUPS
+V1086,Can I change my PIN without going to a bank branch?,CARDS
+V1087,What should I do once my card expires?,CARDS
+V1088,"I have my card, when whill my PIN be available?",CARDS
+V1089,How do I get started when I get my card?,CARDS
+V1090,How do I delete an account?,ACCOUNT
+V1091,Is my account able to be topped up by my friends?,TOPUPS
+V1092,Can I use this app to exchange currencies?,CHARGES
+V1093,I think someone stole money from my card,FRAUD
+V1094,How can I stop someone from using my card after I lost it yesterday.,FRAUD
+V1095,Are there limitations to what currency I can hold?,CHARGES
+V1096,Does a discount apply if I exchange currencies frequently?,CHARGES
+V1097,I need to do a card activation.,CARDS
+V1098,Is there an issue with my card payment as it has not gone through.,CARDS
+V1099,My card payment still pending,CHARGES
+V1100,Are there any places that won't take my card?,CARDS
+V1101,Do you know the reason why my card payment was declined?,CARDS
+V1102,Help.  My card is broken.,CARDS
+V1103,The ATM didn't give me the amount I asked for,CASH
+V1104,Why do you need so much information about my identity?,ACCOUNT
+V1105,Will there be a fee if I receive a SEPA transfer,CHARGES
+V1106,"I sent a payment, but the person I sent it to says they don't have it",TRANSFERS
+V1107,I topped up but it isn't in my account,TOPUPS
+V1108,"I changed the currency, but why is it costing more?",CHARGES
+V1109,Is my child too young to sign up?,ACCOUNT
+V1110,"I normally don't use ATMs, but I was in a rush today and had to withdraw some cash. The ATM gave me the wrong amount of money and now my app is not showing the same amount as it should. What do I do?",CASH
+V1111,In what increments can I top-up my card?,TOPUPS
+V1112,Why would there be an extra charge on my app?,CHARGES
+V1113,Please tell me where I can update my details since I moved.,ACCOUNT
+V1114,"There are transactions that I don't remember making, i think someone might have gotten my card details and is now using it.",FRAUD
+V1115,I purchased something about one to two weeks ago but for some reason the payment was returned to my account today even though I've already received one of the items. Can you tell me what's going on?,CHARGES
+V1116,Is there extra fees for making a withdraw in a different country at a cash machine.,CHARGES
+V1117,my refund has not hit my account yet,CHARGES
+V1118,How can I convert currencies?,CHARGES
+V1119,"Someone withdrew money from my account, and it wasn't me.",FRAUD
+V1120,Why am I missing my refund,CHARGES
+V1121,Can my children open an account?,ACCOUNT
+V1122,I'm still waiting for my card.,CARDS
+V1123,I'm at the ATM right now and it only allowed me to withdraw 10 pounds instead of my requested 30. What's going on? How can I fix this?,CASH
+V1124,I tried to withdraw 50 pounds but it only gave me 30. Where is the rest of my money?,CASH
+V1125,Why can't I see my refund in my statement?,CHARGES
+V1126,Can you tell me exactly what fees I will expect to see in regards to your cards?,CARDS
+V1127,Why is my beneficiary not working?,TRANSFERS
+V1128,How do I replace a stolen card?,FRAUD
+V1129,I requested a higher amount for my cash withdrawal,CASH
+V1130,how long will it take for my transfer to stop pending,TRANSFERS
+V1131,I need assistance addressing a direct debit that I did not do myself.,FRAUD
+V1132,Do you allow exchanges of EUR?,CHARGES
+V1133,I see a direct debit that isn't mine? How can I get my money back?,FRAUD
+V1134,I would like to cancel a purchase.,CHARGES
+V1135,Are there directions to get a new passcode if I forgot mine?,ACCOUNT
+V1136,"Hearing about your verification results from us may take anywhere from 10 minutes to approximately one hour.  If this verification has in fact, failed, double-check to make sure that your images are clear.  Also make sure that your document photos have no blur or glare. They need to be readable.  You must also be 18 years of age or older and be a resident of Switzerland or the European Economic Area to open an account.",ACCOUNT
+V1137,"I live in America, but I would like a card.",ACCOUNT
+V1138,What's taking so long for this payment to go through?,CHARGES
+V1139,Help me verify my identify?,ACCOUNT
+V1140,I would like to know how exchange rates are calculated when transferring funds.,CHARGES
+V1141,Can I use it outside of Europe?,ACCOUNT
+V1142,Can I top-up any amount I wish on any given day?,TOPUPS
+V1143,The exchange rate for case abroad is applied wrong.,CHARGES
+V1144,How much does it cost to top up a US-issued card?,CHARGES
+V1145,My phone has been stolen.,FRAUD
+V1146,What are the details of disposable card limitations?,CARDS
+V1147,How long does it take for money to transfer?  I sent some to a friend and it hasn't gone through yet.,TRANSFERS
+V1148,Why does top-up require verification?,TOPUPS
+V1149,I tried my PIN too many times and now my card won't work!,CARDS
+V1150,Has my top-up been cancelled?,TOPUPS
+V1151,how to get a new card in china,CARDS
+V1152,My transfer has been declined.,TRANSFERS
+V1153,Why isn't my balance reflecting a transfer I did?,TRANSFERS
+V1154,My cash deposit isn't in my account. What happened?,TOPUPS
+V1155,Is there a way to reset my PIN?,CARDS
+V1156,Am I going to be charged for receiving  money?,CHARGES
+V1157,Is it possible for me to set up separate accounts for my kids?,ACCOUNT
+V1158,I can't find my refund. Please help.,CHARGES
+V1159,I need to exchange some foreign currency. What's the charge for doing that?,CHARGES
+V1160,when will the balance on my account change form a transfer,TRANSFERS
+V1161,Someone mugged my and stole everything.  I can't use the app.  What should I do?,FRAUD
+V1162,Why can I not get cash from the ATM?,CASH
+V1163,What should I do if I lost my phone?,FRAUD
+V1164,"Hello, my transfers are getting failed continuously, in spite of the fact that all the recipient details are correct. Please advise.",TRANSFERS
+V1165,Reasons for top up cancellation.,TOPUPS
+V1166,How long will my top-up be pending?,TOPUPS
+V1167,What can I do if I lost my card?,FRAUD
+V1168,I need to know what foreign exchange rate I can get.,CHARGES
+V1169,How many payments can I make using a virtual card?,CARDS
+V1170,Why would the app deny my top-up?,TOPUPS
+V1171,help my money isnt showing up,TRANSFERS
+V1172,At what places accept my card?,CARDS
+V1173,Where can I modify my details?,ACCOUNT
+V1174,You provide support in what countries?,ACCOUNT
+V1175,I paid with my card and was charged extra,CHARGES
+V1176,"When I use my card, it says decline?",CARDS
+V1177,"help, lost my card",FRAUD
+V1178,There is a card payment I'm not familiar with.,FRAUD
+V1179,Why isn't my Google Pay top up working for me? Did I do something wrong?,CARDS
+V1180,How fast can you fix an error in payment?  I made a payment in the wrong account yesterday and it needs to be adjusted by tomorrow for my rent.,TRANSFERS
+V1181,How long do you have to wait to see your virtual card your ordered?,CARDS
+V1182,I just got my new card.  How can I activate it?,CARDS
+V1183,Please specify any limitations that come along with disposable cards.,CARDS
+V1184,How long will an urgent transfer from China take?,TRANSFERS
+V1185,The ATM didnt let me get cash,CASH
+V1186,Help me use American Express to add money to the account.,CARDS
+V1187,How can I get my money that I didn't get from the ATM?,CASH
+V1188,Are money transfers free?,CHARGES
+V1189,I couldn't make a transfer because it was declined,TRANSFERS
+V1190,How long will a transfer be pending for?,TRANSFERS
+V1191,"I had a problem with my card payment, can you help?",CARDS
+V1192,"There are a couple payments with my card shown in the app that i really make myself. What's going on with this, maybe someone has access to my card?!",FRAUD
+V1193,How do I see my updated balance after I make a cheque or cash deposit?,TOPUPS
+V1194,I'm pretty sure my top up is still pending.,TOPUPS
+V1195,"I have been double charged for a couple of things this week, and would appreciate a refund for the duplicate charges.",CHARGES
+V1196,Which part of the app do I order virtual cards from?,CARDS
+V1197,"My top-up was cancelled, could my bank be the problem?",TOPUPS
+V1198,What do you do to transfer money to my account?,TRANSFERS
+V1199,How do I make my top up complete?,TOPUPS
+V1200,Please verify my top-up card,TOPUPS
+V1201,What documents do I need to get together to verify my identity?,ACCOUNT
+V1202,I was charged an additional amount of money for making a purchase with my card,CHARGES
+V1203,I withdrew  money from the ATM and was overcharged.  It said nothing about an extra fee.,CHARGES
+V1204,Why hasn't my top up gone through?,TOPUPS
+V1205,I tried to make a payment with my card and it was declined. Why is it pending?,CHARGES
+V1206,I haven't received my virtual card.,CARDS
+V1207,Why hasn't my payment gone through yet?,CHARGES
+V1208,what is the matter?,FRAUD
+V1209,What can I use to verify my identity?,ACCOUNT
+V1210,How do I prove I am who I am?,ACCOUNT
+V1211,Can exchanged be made to EUR?,CHARGES
+V1212,Why is it taking so long to update my balance transfer?,TRANSFERS
+V1213,My top up was rejected. Why?,TOPUPS
+V1214,I believe you charged me too much to exchange my money,CHARGES
+V1215,What are the fees imposed when I make a transaction?,CHARGES
+V1216,Why hasn't my account updated?,TOPUPS
+V1217,How long do European transfers take?,TRANSFERS
+V1218,"There's a €1 fee on my statement, why?",CHARGES
+V1219,There was a strange transaction made on my account a couple weeks ago by a seller I don't recognize. May you please check on this transaction for me.,FRAUD
+V1220,"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once, second time it works. App still stays pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",CHARGES
+V1221,There is a strange payment on my card and I don't know what to do.,FRAUD
+V1222,Why do I need to verify my funds?,ACCOUNT
+V1223,When can I expect the transfer to arrive in my account?,TRANSFERS
+V1224,What countries are you located in?,ACCOUNT
+V1225,"The ATM charged me an extra fee, Why?",CHARGES
+V1226,"There are incorrect charges on my account, there was a WD that was made by someone else.  I still have my card though.",FRAUD
+V1227,Everything was stolen from me.  I can't use the app.  Please advise.,FRAUD
+V1228,I can't get into the app with the passcode.,ACCOUNT
+V1229,What is the reason why the transfer shows as pending?,TRANSFERS
+V1230,I cannot get my card out of the ATM.,CASH
+V1231,There is a withdrawal waiting.,CASH
+V1232,I've made a transfer from France two days ago but I was wondering if international transfers take longer to arrive because it hasn't made it yet.,TRANSFERS
+V1233,In a recent withdrawal I received less cash than I expected to receive.  Did someone make an error with the exchange rate?,CHARGES
+V1234,i tried to do a transfer to an account but it didn't work,TRANSFERS
+V1235,I believe my top up has failed,TOPUPS
+V1236,When can I expect my card? I live in the US.,CARDS
+V1237,Can I have a discount if I exchange currency often?,CHARGES
+V1238,"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?",CARDS
+V1239,Does it cost anything to get a new card? Mine's about to expire and I'd also like to know how long it takes to get the new one.,CARDS
+V1240,Could you help my figure out the exchange fee?,CHARGES
+V1241,Can I change my PIN abroad?,CARDS
+V1242,It's not letting me transfer money to my beneficiery.,TRANSFERS
+V1243,I would love one of the virtual cards!,CARDS
+V1244,What can you tell me about the card PIN?,CARDS
+V1245,Can I reactivate my card? I reported it lost and found it this morning in my jacket.,CARDS
+V1246,Why was my cash withdrawal cancelled at the ATM?,CASH
+V1247,Do you think you're asking for too much information about me?,ACCOUNT
+V1248,I need to know where this charge is coming from?,FRAUD
+V1249,"I want to top up my account by a bank transfer, but will I be charged?",CHARGES
+V1250,why is there a fee for the transfer I made?,CHARGES
+V1251,What should I do since my card is trapped in the ATM?,CASH
+V1252,Isn't my top-up supposed to mean its complete?,TOPUPS
+V1253,My friend says he hasn't received my transaction,TRANSFERS
+V1254,I think my passcode was changed,ACCOUNT
+V1255,The app doesn't think it's me.,ACCOUNT
+V1256,I live in Germany. Is that one of the countries you are in? What other countries are you in?,ACCOUNT
+V1257,I am unable to transfer money. I believe it is not working because it states it was declined.,TRANSFERS
+V1258,My payment didn't work and the money is in back in my account.,CHARGES
+V1259,Could I get a mastercard if that's reasonable?,CARDS
+V1260,"I did a transfer to my account, but it hasn't shown up",TRANSFERS
+V1261,I went to top up my card and it was cancelled.,TOPUPS
+V1262,Can you please explain the topping up transfer process?,TRANSFERS
+V1263,Please let me know how to change my PIN?,CARDS
+V1264,Do I have to pay extra if I use an international card to top up my account?,CHARGES
+V1265,My top up is not working,TOPUPS
+V1266,There is a cash withdrawal in my account that isn't mine.,FRAUD
+V1267,"There is a direct debit that I didn't set up, what should I do?",FRAUD
+V1268,Will the card be a Mastercard or a Visa?,CARDS
+V1269,Can I keep using my card after it expires?,CARDS
+V1270,When can I expect my transfer to reach my account?,TRANSFERS
+V1271,When will I recieve my new card?,CARDS
+V1272,"Someone has stolen my phone, what should I do?",FRAUD
+V1273,Can you tell me where I can withdraw money?,CASH
+V1274,I am still waiting for my card.,CARDS
+V1275,My payment came back for something i'm trying to buy online? it's been doing it for two weeks.  do you know what the issue is?,CHARGES
+V1276,Why hasn't my cash been deposited yet?,TOPUPS
+V1277,i dont recognize a charge on my card,FRAUD
+V1278,What do I need to do in order to get a new card?,CARDS
+V1279,"Hey, I attempted to top up my card today and for some reason it didn't work. When I did it the other way it worked just fine. Could you help me figure out why this is happening please?",TOPUPS
+V1280,My card is almost expired.  How fast will I get a new one and what is the cost?,CARDS
+V1281,my cash withdrawal has not come out of my account yet.,CASH
+V1282,What's the reason my new card hasn't come?,CARDS
+V1283,Why can't I see a transfer to my account?,TRANSFERS
+V1284,Can someone please help assist me by explaining to me why my pass-code is not working?,ACCOUNT
+V1285,Can you help me figure out what is going on with a debit payment that is showing up on my account I am not sure is suppose to be there.,FRAUD
+V1286,Why do you keep declining my transfers? it's always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening .,TRANSFERS
+V1287,"I no longer want this account, what should I do?",ACCOUNT
+V1288,Are there topping up fees if I have to transfer?,CHARGES
+V1289,I'm trying to take money from my account but its not letting me. Help!,CASH
+V1290,What is the rate for exchange fees?,CHARGES
+V1291,I placed my order a week ago. Is it ok that my card isn't here yet?,CARDS
+V1292,Is there a limit on the number of times I can use a disposable card?,CARDS
+V1293,Is there a limit to auto top?,TOPUPS
+V1294,My card payments have stopped.,CHARGES
+V1295,Help! I need to cancel a transaction.,TRANSFERS
+V1296,I have a top up card. Where is the verification code?,TOPUPS
+V1297,"I would like to delete my account now, please.",ACCOUNT
+V1298,What ATM locations are near me?,CASH
+V1299,My transfer failed,TRANSFERS
+V1300,How long will this take to get to me?,CARDS
+V1301,How do I change my details?,ACCOUNT
+V1302,I can't get the ATM to give me any cash,CASH
+V1303,I transferred money and it hasn't come yet,TRANSFERS
+V1304,Extra charge during transfer,CHARGES
+V1305,Can I pay more to get it deliver quicker?,CARDS
+V1306,what steps do you take to check identity,ACCOUNT
+V1307,why was a transfer declined,TRANSFERS
+V1308,Why cant I send money to a beneficiary?,TRANSFERS
+V1309,I made a payment but the app gave the money back.,CHARGES
+V1310,I made a check deposit but the cash hasn't arrived in my account yet.,TOPUPS
+V1311,"Pending still shows on this transfer, why?",TRANSFERS
+V1312,I bought something abroad and the exchange rate applied is wrong,CHARGES
+V1313,Is this app capable of exchanging currencies?,CHARGES
+V1314,Are EUR exchanges acceptable?,CHARGES
+V1315,I will be traveling.  Can I add money automatically?,TOPUPS
+V1316,Is there a specific date it can be delivered by?,CARDS
+V1317,I am under the impression that my top up is still pending,TOPUPS
+V1318,"There was money taken out of my account, and I'm pretty sure I didn't do it.",FRAUD
+V1319,When did you send me my new card?,CARDS
+V1320,I need a transaction reversed from my account.,CHARGES
+V1321,i need to trace a deposit,ACCOUNT
+V1322,Can I top up online?,TOPUPS
+V1323,Do you have a problem with EUR exchanges?,CHARGES
+V1324,A random charge got added to my card,FRAUD
+V1325,"How long do transfers to international banks take? I made one to france a couple of days ago, but it's still not there.",TRANSFERS
+V1326,What do I do if there is an electronic debit that is not correct?,FRAUD
+V1327,Can you tell me what I need for identity validation?,ACCOUNT
+V1328,the exchange rate for my withdrawal is wrong,CHARGES
+V1329,What do I do to activate my new card?,CARDS
+V1330,Will I have to wait much longer for my new card to arrive?,CARDS
+V1331,I want to start using my card.,CARDS
+V1332,Do I have to manually top-up my account each time or will it do it on its own?,TOPUPS
+V1333,"I purchased something and the seller hasn't received the money yet, but it has been deducted from my account.",CHARGES
+V1334,I know I'm getting a new card but would like know when I can expect to receive it.,CARDS
+V1335,Is there a charge for a physical card?,CARDS
+V1336,Still waiting on my refund...,CHARGES
+V1337,I am travelling and I was wondering what your exchange rates are,CHARGES
+V1338,What do I need to do to receive my payroll in the account?,TRANSFERS
+V1339,How can I transfer money to a beneficiary?,TRANSFERS
+V1340,I can't use top up on Google Pay.,CARDS
+V1341,My card hasn't been working when I try to use it.,CARDS
+V1342,A transaction is showing more than once.,CHARGES
+V1343,How long will it take to receive my money from my transfer transaction?,TRANSFERS
+V1344,Someone used my card without my permission.,FRAUD
+V1345,"I want to do a bank transfer to this bank, from an account at another bank.",TRANSFERS
+V1346,What proof do you need for my identification?,ACCOUNT
+V1347,My transaction from earlier needs to be reversed.,TRANSFERS
+V1348,My payment has been returned.,CHARGES
+V1349,My statement shows and extra 1$ that was charged to it and I would like to know why.,CHARGES
+V1350,"I got cash from an ATM earlier but it shows up as pending in the app. How can this still be pending, I already received the cash?",CASH
+V1351,How do I obtain a second card?,CARDS
+V1352,Would I have to pay anything if I need an additional card?,CARDS
+V1353,Can I use a cheque to top up my account,TOPUPS
+V1354,"I just transferred some money into my account and do not see it updated yet, can you assist?",TRANSFERS
+V1355,What steps are taken to transfer money into my account?,TRANSFERS
+V1356,Can you tell me how many currencies I can hold?,CHARGES
+V1357,Why am I being asked to verify my identity?,ACCOUNT
+V1358,I'm getting an error when trying to make a payment. I want to purchase a flat but my mortgage payment needs to go through. Can you help me?,TRANSFERS
+V1359,I couldn't transfer money to a beneficiery,TRANSFERS
+V1360,I'm in China and really need a new card.,CARDS
+V1361,My payment has an incorrect exchange rate.,CHARGES
+V1362,I want to choose a new PIN.,CARDS
+V1363,Can I receive my card anywhere?,CARDS
+V1364,I am looking to transfer some money from my other bank account into this one.,TRANSFERS
+V1365,Hi i received an error message informing me about the transaction failure. I have done the money transfer before and it never failed. Please let me know what is the issue this time.,TRANSFERS
+V1366,Do you give refunds?,CHARGES
+V1367,I tried topping up for the first time today since I am a new customer. It doesn't appear that it's working. It has been pending for at least half an hour. Please take care of this.,TOPUPS
+V1368,Am I able to get a refund for something I bought?,CHARGES
+V1369,I don't see me 'top up' in my wallet,TOPUPS
+V1370,I can't find my phone; what can I do to prevent someone from accessing my account on it?,FRAUD
+V1371,Do you supply both Visa and Mastercard?,CARDS
+V1372,i bought the wrong size and would like a refund,CHARGES
+V1373,Is there a way to get a virtual card?,CARDS
+V1374,A Bank ATM did not give my card back. What do I do now?,CASH
+V1375,Is topping up unlimited?,TOPUPS
+V1376,What's the wait time for European transfers?,TRANSFERS
+V1377,Can I use your app to exchange between USD and GBP,CHARGES
+V1378,Can I add money automatically to my account while traveling?,TOPUPS
+V1379,Why am I not allowed to verify my id?,ACCOUNT
+V1380,How do I get my card back after the ATM swallowed it.,CASH
+V1381,How long will I have to wait for my money to be in my account?,TRANSFERS
+V1382,how to exchange currencies,CHARGES
+V1383,Is there a charge for topping up by card?,CHARGES
+V1384,"Transferred to account is not successful, help please?",TRANSFERS
+V1385,Has my card been lost in delivery?,CARDS
+V1386,What is the reason for the fee charge on my transfer?,CHARGES
+V1387,I can't recall my password.,ACCOUNT
+V1388,Can I add money to my card automatically during a trip?,TOPUPS
+V1389,Why did my payment fail?,CARDS
+V1390,I transferred money from one account to another account and I charged a fee for it. Why is that?,CHARGES
+V1391,Help me close my account.,ACCOUNT
+V1392,I tried to transfer money but it didn't go through,TRANSFERS
+V1393,I want to cancel a transaction from this morning.,TRANSFERS
+V1394,I'm unhappy with the exchange rate your cash transactions.,CHARGES
+V1395,What are the steps for my friend to send me money?,TRANSFERS
+V1396,What happens when a payment is reverted?,CHARGES
+V1397,My card was working but now it doesn't.,CARDS
+V1398,"If I want to get an account for my daughter, can I do that?",ACCOUNT
+V1399,I would like to know which fiat currencies are recognized by your organization.,CHARGES
+V1400,My payment was terminated,CHARGES
+V1401,how much does it cost to add money,CHARGES
+V1402,My last ATM request did not go through due to a declined card. Please cancel the request on my account.,CASH
+V1403,May I change my PIN?,CARDS
+V1404,How do I add money to my card?,TOPUPS
+V1405,"I might be paranoid, but someone may be using my card.",FRAUD
+V1406,How can get a Visa card?,CARDS
+V1407,Why is my transfer still pending after all this time?,TRANSFERS
+V1408,Why did you charge me for taking out cash?,CHARGES
+V1409,There's a cash withdrawal I am certain I did not make,FRAUD
+V1410,One of my card payments looks like it's stuck but I have made the payment days ago. How long until the payment will be applied to my account?,CHARGES
+V1411,How do I shut down my account and get out of this company?,ACCOUNT
+V1412,where exactly does money come from,ACCOUNT
+V1413,I didn't enjoy my tutor session and want a refund back. How do I go about doing this?,CHARGES
+V1414,"I tried transferring money to a beneficiary, however, I was unsuccessful.",TRANSFERS
+V1415,"When I tried to transfer funds to my friend today I was unable to do so, why?",TRANSFERS
+V1416,Do you have any options to top up with a cheque on my account?,TOPUPS
+V1417,Why isn't top-up working? My top-up money disappeared after I saw that it was successfully transferred. Is it gone? Where did it go?,TOPUPS
+V1418,What ATM accepts Mastercard?,CASH
+V1419,"I've got a problem - I purchased an item maybe a week or two ago, but to the payment came back to my account! I've already got what I ordered, so why are the payment funds showing up in my account?",CHARGES
+V1420,"I'm waiting for the ID verification to go through still, so is it too soon to use my account?",ACCOUNT
+V1421,I want to activate my new card.,CARDS
+V1422,My phone is missing.,FRAUD
+V1423,My transfer didn't work how come?,TRANSFERS
+V1424,What is the current exchange fee?,CHARGES
+V1425,Where can I order my virtual card?,CARDS
+V1426,"I want to start using my card, how do I activate it?",CARDS
+V1427,Why did the funds for one of my purchase come back to my account?,CHARGES
+V1428,Do you have any age limit?,ACCOUNT
+V1429,The wrong exchange rate applied to my cash withdrawal.,CHARGES
+V1430,I'd like to open an account for my kids can I do that?,ACCOUNT
+V1431,My phone was stolen! What do I need to do?,FRAUD
+V1432,I don't think my top up worked,TOPUPS
+V1433,Can I use my card in Austria?,ACCOUNT
+V1434,"I've use my accounts all the time to manage my payments for my place abroad that I just got. I now see that I suddenly have new fees.I'm a frequent customer, so why are you charging me new fees instead of rewarding me?",CHARGES
+V1435,I've just got married and want to change my name.,ACCOUNT
+V1436,I think I am having an issue with withdraws on my card. It was declined on the way to work this morning. This hasn't happened in the past.,CASH
+V1437,How can many disposable cards can I have per day?,CARDS
+V1438,Help me unblock my account.  I entered the PIN wrong too many times.,CARDS
+V1439,"for god sake, just delete my account i am sick of this",ACCOUNT
+V1440,I was charged twice for the same purchase!,CHARGES
+V1441,What can I do if my card details where stolen from my car? I think they used my card to buy gas.,FRAUD
+V1442,I would like to verify my source of funds.,ACCOUNT
+V1443,"I can't find my card, it is lost.",FRAUD
+V1444,"Looks like my card payment was made twice by mistake. I went to pay at the store earlier which rejected once, second time it worked. App is on pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",CHARGES
+V1445,Do you issue cards for someone living in the US?,ACCOUNT
+V1446,Is there an extra charge to exchange different currencies?,CHARGES
+V1447,Does it cost anything to do currency exchanges?,CHARGES
+V1448,where do I top up my google pay?,CARDS
+V1449,Where is the top-up verification code located?,TOPUPS
+V1450,"I no longer have my phone, what should I do?",FRAUD
+V1451,Is it simple to transfer money using my credit card?,TOPUPS
+V1452,Can you unblock my pin because I put the wrong one too many times.,CARDS
+V1453,When did I get a $1 extra fee on my statement?,CHARGES
+V1454,I am having trouble verifying my id.,ACCOUNT
+V1455,"There is a direct debit charge that I don't recognize, what can I do?",FRAUD
+V1456,How can I get a card sent to China?,CARDS
+V1457,The wrong exchange rate was used when I purchased an item.,CHARGES
+V1458,Tell me why my balance did not change when I tranferred cash.,TRANSFERS
+V1459,The exchange rate applied was incorrect when I was traveling outside the country.,CHARGES
+V1460,There is a strange 1£ charge that appears as pending on my statement. What's the cause for that? I haven't purchased anything for a pound.,CHARGES
+V1461,I would like to know how to work out where my funds came from?,ACCOUNT
+V1462,I had a payment reverted and would like to figure out why.,CHARGES
+V1463,The exchange rate I was charged for a purchase was not right.,CHARGES
+V1464,"My top up keeps showing pending?  How long will things be like this?  Days, weeks, months?  I need the money quite urgently for an important coffee purchase, can you please let me know when top up will work?",TOPUPS
+V1465,"Could you refund my transaction, I paid it into the wrong account. I need to be able to pay it into the right account by tomorrow.",TRANSFERS
+V1466,I'm not sure why the card payment didn't work.,CARDS
+V1467,Can I get a Visa instead of a MasterCard?,CARDS
+V1468,the bank transfer was declined,TRANSFERS
+V1469,I would like to change to a different currency.,CHARGES
+V1470,Should I keep waiting for my card to be delivered?,CARDS
+V1471,"I'm not in the UK, but can I still get a card?",ACCOUNT
+V1472,I have a new phone number and need to edit my contact information.,ACCOUNT
+V1473,I need help making this transfer. I keep getting an error. I'm trying to purchase a flat but i need my mortgage payment to go through first. Can you help?,TRANSFERS
+V1474,How many disposable cards am I allowed to have?,CARDS
+V1475,Is there a reason that my transfer failed?,TRANSFERS
+V1476,Why have I all of a sudden been charged for my ATM withdrawal? I thought the withdrawals were free because this is the first time I've ever had this problem.,CHARGES
+V1477,The card that I have isn't working. This is the physical card.,CARDS
+V1478,Can I use cash to top up,TOPUPS
+V1479,I should have a refund in my statement but I can't see it,CHARGES
+V1480,Everytime I try to prove my identity it won't let me.,ACCOUNT
+V1481,Do you offer SWIFT transfers?,CHARGES
+V1482,I AM MISSING CASH FROM MY BANK ACCOUNT ACCORDING TO MY APP,FRAUD
+V1483,I made a transfer and they haven't received the money I sent them.,TRANSFERS
+V1484,I would like to cancel my previous transaction,TRANSFERS
+V1485,Won't let me top my card up!! Who can get it sorted out for me? It's urgent! How do I find out what the problem is with my card and how else to top it up?,TOPUPS
+V1486,I'd like like to know where I can order a virtual card?,CARDS
+V1487,Can I have it by a certain date?,CARDS
+V1488,Would you give me a mastercard and visa?,CARDS
+V1489,I had to pay one pound more than the set price!,CHARGES
+V1490,How can I activate my new card?,CARDS
+V1491,Do you know how to change my card PIN?,CARDS
+O000,set a warning for when my bank account starts running low,OUT_OF_SCOPE
+O001,a show on broadway,OUT_OF_SCOPE
+O002,who has the best record in the nfl,OUT_OF_SCOPE
+O003,how do i find the area of a circle,OUT_OF_SCOPE
+O004,how many onions do i have on hand,OUT_OF_SCOPE
+O005,what is the name of the 13th president,OUT_OF_SCOPE
+O006,show me recent activity in my backyard,OUT_OF_SCOPE
+O007,how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,OUT_OF_SCOPE
+O008,does our bank have free notary,OUT_OF_SCOPE
+O009,what were the top stories this week,OUT_OF_SCOPE
+O010,can i mix antifreeze with water,OUT_OF_SCOPE
+O011,are any earning reports due,OUT_OF_SCOPE
+O012,show me the channel guide,OUT_OF_SCOPE
+O013,is the pnc bank open,OUT_OF_SCOPE
+O014,where does the power steering fluid go,OUT_OF_SCOPE
+O015,when was the last time the president visited floridau,OUT_OF_SCOPE
+O016,how can i keep my windshield from fogging up in winter,OUT_OF_SCOPE
+O017,how do i compute the median of a set of numbers,OUT_OF_SCOPE
+O018,what is happening with brexit right nowu,OUT_OF_SCOPE
+O019,are there any new companies to look out for,OUT_OF_SCOPE
+O020,can you tell me how to compute price per ounce,OUT_OF_SCOPE
+O021,how to unclog a drain,OUT_OF_SCOPE
+O022,am kind of busy now,OUT_OF_SCOPE
+O023,what new reality shows are there for 2019,OUT_OF_SCOPE
+O024,what is the purpose or benefit of a cash advance,OUT_OF_SCOPE
+O025,how can i root an android phone,OUT_OF_SCOPE
+O026,is android better than iphone,OUT_OF_SCOPE
+O027,are androids expensive,OUT_OF_SCOPE
+O028,how long does it take to become an architect,OUT_OF_SCOPE
+O029,who are some famous living architects,OUT_OF_SCOPE
+O030,find out for me as to why people get autism,OUT_OF_SCOPE
+O031,is autism a genetic disease,OUT_OF_SCOPE
+O032,is flu contagious,OUT_OF_SCOPE
+O033,is it true that nicotine is harder to kick than heroin,OUT_OF_SCOPE
+O034,please inform me on bad habits and overcoming them,OUT_OF_SCOPE
+O035,are bad habits closely related with addictions,OUT_OF_SCOPE
+O036,does hypnosis work to break bad habits,OUT_OF_SCOPE
+O037,king of acid,OUT_OF_SCOPE
+O038,suo2,OUT_OF_SCOPE
+O039,what university in the united states offers the best biomedical engineering program,OUT_OF_SCOPE
+O040,what's the definition of nuclear engineering,OUT_OF_SCOPE
+O041,when was electrical engineering created,OUT_OF_SCOPE
+O042,what is naval engineering,OUT_OF_SCOPE
+O043,is it possible to survive in a black hole,OUT_OF_SCOPE
+O044,where do black holes come from,OUT_OF_SCOPE
+O045,what are black holes,OUT_OF_SCOPE
+O046,what was the final vote count in the brexit referendum,OUT_OF_SCOPE
+O047,can you tell me the latest georgia news,OUT_OF_SCOPE
+O048,is the brexit finalized yet,OUT_OF_SCOPE
+O049,the birds fly with there wings,OUT_OF_SCOPE
+O050,how the birds fly,OUT_OF_SCOPE
+O051,where does cannabis originate from,OUT_OF_SCOPE
+O052,how are my cannabis stocks doing,OUT_OF_SCOPE
+O053,is marijuana addictive,OUT_OF_SCOPE
+O054,should i hit or stay at 17 in blackjack,OUT_OF_SCOPE
+O055,what game has the best odds at a casino,OUT_OF_SCOPE
+O056,what's the best opening gambit for a game of chess,OUT_OF_SCOPE
+O057,what side in chess has the general advantage,OUT_OF_SCOPE
+O058,how do i get better at go,OUT_OF_SCOPE
+O059,how high does my sat score need to be to get into harvard,OUT_OF_SCOPE
+O060,what'll an education at boulder state college run,OUT_OF_SCOPE
+O061,what's the average gpa to get into yale,OUT_OF_SCOPE
+O062,what act score is considered good,OUT_OF_SCOPE
+O063,what cryptocurrency gained the most in 2018,OUT_OF_SCOPE
+O064,what's the best crypto to buy in 2019,OUT_OF_SCOPE
+O065,how is crypto legal,OUT_OF_SCOPE
+O066,are there any cybersecurity jobs available in pittsburgh,OUT_OF_SCOPE
+O067,how many firewalls should i have and what type,OUT_OF_SCOPE
+O068,how can i breach a network,OUT_OF_SCOPE
+O069,how does cybersecurity work,OUT_OF_SCOPE
+O070,how many countries in the world are democracies,OUT_OF_SCOPE
+O071,is the united states a democracy,OUT_OF_SCOPE
+O072,which nations are not democratic,OUT_OF_SCOPE
+O073,how does a democracy work,OUT_OF_SCOPE
+O074,please get me my wheelchair,OUT_OF_SCOPE
+O075,what's the best dog food to feed my puppy,OUT_OF_SCOPE
+O076,how do you know when your dog is ill,OUT_OF_SCOPE
+O077,what dog breed sold the most in 2018,OUT_OF_SCOPE
+O078,how much food should i feed my cat,OUT_OF_SCOPE
+O079,what does it mean if i dream of falling off a building,OUT_OF_SCOPE
+O080,is it bad to not remember your dreams,OUT_OF_SCOPE
+O081,why do we dream,OUT_OF_SCOPE
+O082,"do ducks eat meat, vegetables, or both",OUT_OF_SCOPE
+O083,what is the friendliest breed,OUT_OF_SCOPE
+O084,what do geese eat,OUT_OF_SCOPE
+O085,do ducks sleep,OUT_OF_SCOPE
+O086,are over the ear headphones better than in ear headphones,OUT_OF_SCOPE
+O087,what brand of earphones is the best reviewed of 2019,OUT_OF_SCOPE
+O088,are white and brown eggs any different,OUT_OF_SCOPE
+O089,where do eggs come from,OUT_OF_SCOPE
+O090,how can i easily replace a string on my guitar,OUT_OF_SCOPE
+O091,how do you learn how to play electric violin,OUT_OF_SCOPE
+O092,can you give me the standard tuning notes,OUT_OF_SCOPE
+O093,what is the cheapest electric guitar,OUT_OF_SCOPE
+O094,you want to know about current time now,OUT_OF_SCOPE
+O095,what does it mean to have equality,OUT_OF_SCOPE
+O096,what site publishes the most fake news,OUT_OF_SCOPE
+O097,can you tell me some fake news,OUT_OF_SCOPE
+O098,is cnn really fake news,OUT_OF_SCOPE
+O099,why is there fake news,OUT_OF_SCOPE
