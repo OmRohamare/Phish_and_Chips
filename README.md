@@ -48,6 +48,21 @@ pip install -r requirements.txt
 python client/build_data.py
 ```
 
+---
+
+## Neural Model & Pre-Declared Early-Stopping Rule (R3)
+
+- **Architecture (`src/neural.py`):** 3-seed ensemble of from-scratch PyTorch `nn.EmbeddingBag(V, d=128, mode="mean")` -> `Dropout(0.3)` -> `Linear(128, 77)` using a custom stopword-keeping tokenizer (expanding contractions such as `isn't`/`don't` to also emit `"not"`). Saved cleanly without pickle to `models/neural.pt` and `models/vocab.json`.
+- **Pre-Declared Early-Stopping Rule:**
+  > *"Checkpoint weights at the epoch with strictly lowest validation cross-entropy loss (`data/splits/val.csv` in-domain). Terminate training after `patience = 5` consecutive epochs with no improvement >= 1e-4 (maximum 60 epochs, Adam `lr=3e-3`, `weight_decay=1e-6`, batch size 64)."*
+- **Validation Loss Log & Curves:** Logged every epoch in `results/val/neural_loss_log.csv` and plotted in `results/val/neural_loss_curve.png`.
+- **Validation Performance (`data/splits/val.csv`, n=1,592):**
+  - Stage 3 flat threshold (`results/val/neural_before.json`): **Rs 3,588 / 1,000** (0/119 fraud missed, 6/100 OOS auto, 0.8% misroutes, 72.0% auto — ALL PASS).
+  - Stage 4 calibrated cascade (`results/val/neural.json`): **Rs 3,327 / 1,000** (0/119 fraud missed, 10/100 OOS auto, 1.3% misroutes, 75.6% auto — ALL PASS, **-Rs 261/1,000**).
+- **Validation-Only Stopword/Negation Ablation (`src/ablation_negonly.py`, `results/ablation_negonly.txt`):** Keeping all stopwords (`0.8923 +/- 0.0040` val intent acc) outperforms dropping stopwords except negations (`0.8555 +/- 0.0054`) and dropping all stopwords (`0.8474 +/- 0.0058`).
+
+---
+
 ## Git Workflow (Contribution Rules)
 1. Always branch from `main`: `git checkout -b feat/<your-feature>`
 2. Commit under your own GitHub account (`Co-authored-by:` for pair work).
