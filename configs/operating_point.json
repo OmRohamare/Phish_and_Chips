@@ -1,0 +1,21 @@
+{
+  "default_model": "neural",
+  "baseline": {
+    "T": 0.6425,
+    "tau_main": 0.65,
+    "tau_fraud_route": 0.55,
+    "tau_fraud_veto": 0.006,
+    "tau_H": 0.5
+  },
+  "neural": {
+    "T": 1.0301,
+    "tau_main": 0.95,
+    "tau_fraud_route": 0.75,
+    "tau_fraud_veto": 0.006,
+    "tau_H": 0.45
+  },
+  "stage3_flat_thresholds": {
+    "baseline": 0.64,
+    "neural": 0.97
+  }
+}

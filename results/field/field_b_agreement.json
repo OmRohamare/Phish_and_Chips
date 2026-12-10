@@ -1,0 +1,8 @@
+{
+  "file": "data/field_b.csv",
+  "n_messages": 40,
+  "raw_agreement_count": 40,
+  "raw_agreement_pct": 100.0,
+  "cohens_kappa": 1.0,
+  "accept_py_output": "Field sample B: 40 messages. The two labellers agree on 40 (100%).\nAgreement beyond chance (Cohen's kappa): 1.00"
+}

@@ -1,0 +1,3 @@
+keep_all                 val_acc 0.8923+/-0.0040  negation-msgs val_acc 0.8695+/-0.0093
+drop_all_but_negations   val_acc 0.8555+/-0.0054  negation-msgs val_acc 0.8399+/-0.0145
+drop_all                 val_acc 0.8474+/-0.0058  negation-msgs val_acc 0.8329+/-0.0077

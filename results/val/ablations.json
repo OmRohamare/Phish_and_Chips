@@ -1,0 +1,83 @@
+{
+  "alt_7_queues_direct": {
+    "threshold": 0.91,
+    "all_terms_pass": true,
+    "n": 1592,
+    "fraud_misrouted": 1,
+    "fraud_total": 119,
+    "oos_auto": 1,
+    "oos_total": 100,
+    "misroutes": 7,
+    "human": 442,
+    "auto": 1150,
+    "auto_share": 0.7223618090452262,
+    "misroute_rate_of_auto": 0.00608695652173913,
+    "cost_per_1000": 4763.819095477386
+  },
+  "alt_77_balanced_weights": {
+    "threshold": 0.63,
+    "all_terms_pass": true,
+    "n": 1592,
+    "fraud_misrouted": 0,
+    "fraud_total": 119,
+    "oos_auto": 5,
+    "oos_total": 100,
+    "misroutes": 17,
+    "human": 312,
+    "auto": 1280,
+    "auto_share": 0.8040201005025126,
+    "misroute_rate_of_auto": 0.01328125,
+    "cost_per_1000": 2778.8944723618088
+  },
+  "alt_77_word_plus_char_tfidf": {
+    "threshold": 0.75,
+    "all_terms_pass": true,
+    "n": 1592,
+    "fraud_misrouted": 0,
+    "fraud_total": 119,
+    "oos_auto": 3,
+    "oos_total": 100,
+    "misroutes": 6,
+    "human": 332,
+    "auto": 1260,
+    "auto_share": 0.7914572864321608,
+    "misroute_rate_of_auto": 0.004761904761904762,
+    "cost_per_1000": 2653.2663316582916
+  },
+  "baseline_77_flat_threshold": {
+    "threshold": 0.64,
+    "all_terms_pass": true,
+    "n": 1592,
+    "fraud_misrouted": 0,
+    "fraud_total": 119,
+    "oos_auto": 5,
+    "oos_total": 100,
+    "misroutes": 17,
+    "human": 311,
+    "auto": 1281,
+    "auto_share": 0.8046482412060302,
+    "misroute_rate_of_auto": 0.01327088212334114,
+    "cost_per_1000": 2771.356783919598
+  },
+  "baseline_77_calibrated_cascade": {
+    "params": {
+      "T": 0.6425,
+      "tau_main": 0.65,
+      "tau_fraud_route": 0.55,
+      "tau_fraud_veto": 0.006,
+      "tau_H": 0.5
+    },
+    "all_terms_pass": true,
+    "n": 1592,
+    "fraud_misrouted": 0,
+    "fraud_total": 119,
+    "oos_auto": 5,
+    "oos_total": 100,
+    "misroutes": 17,
+    "human": 341,
+    "auto": 1251,
+    "auto_share": 0.7858040201005025,
+    "misroute_rate_of_auto": 0.013589128697042365,
+    "cost_per_1000": 2997.4874371859296
+  }
+}
