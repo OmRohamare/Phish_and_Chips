@@ -1,0 +1,41 @@
+id,text,suggested_queue,label_1,label_2,queue
+B01,"Someone has used my debit card to make a payment of ₹4,500. I didn't authorise this.",FRAUD,FRAUD,FRAUD,FRAUD
+B02,My wallet was stolen yesterday and my bank card was inside. Please block it immediately.,FRAUD,FRAUD,FRAUD,FRAUD
+B03,"Bhai, mere account se unknown transaction hua hai. Maine ye payment nahi kiya.",FRAUD,FRAUD,FRAUD,FRAUD
+B04,I received an OTP for a transaction that I never initiated. Is someone trying to access my account?,FRAUD,FRAUD,FRAUD,FRAUD
+B05,There are two withdrawals showing on my statement that I don't recognise.,FRAUD,FRAUD,FRAUD,FRAUD
+B06,I think my card details have been leaked because I am seeing purchases I never made.,FRAUD,FRAUD,FRAUD,FRAUD
+B07,"My new debit card arrived today, but I am unable to activate it through the application.",CARDS,CARDS,CARDS,CARDS
+B08,How can I change the PIN of my existing debit card?,CARDS,CARDS,CARDS,CARDS
+B09,My card keeps getting declined at shops even though I have sufficient balance.,CARDS,CARDS,CARDS,CARDS
+B10,Can I get a virtual card for making online purchases?,CARDS,CARDS,CARDS,CARDS
+B11,I applied for a replacement card last week. How can I check its delivery status?,CARDS,CARDS,CARDS,CARDS
+B12,Does your bank support international card payments?,CARDS,CARDS,CARDS,CARDS
+B13,Why was ₹250 deducted as an annual maintenance fee from my account?,CHARGES,CHARGES,CHARGES,CHARGES
+B14,"I paid for an online order, but the merchant refunded me and the money has not arrived.",CHARGES,CHARGES,CHARGES,CHARGES
+B15,I was charged twice for the same restaurant payment. Please help me understand this.,CHARGES,CHARGES,CHARGES,CHARGES
+B16,Why is the exchange rate different from the rate displayed on Google when I paid in dollars?,CHARGES,CHARGES,CHARGES,CHARGES
+B17,My card payment is showing as pending for three days. When will the amount be reversed?,CHARGES,CHARGES,CHARGES,CHARGES
+B18,Is there any extra fee when I use my travel card in Europe?,CHARGES,CHARGES,CHARGES,CHARGES
+B19,"I transferred ₹8,000 to my friend yesterday, but they haven't received the money yet.",TRANSFERS,TRANSFERS,TRANSFERS,TRANSFERS
+B20,"My bank transfer failed, but the amount was deducted from my account.",TRANSFERS,TRANSFERS,TRANSFERS,TRANSFERS
+B21,How do I add a new beneficiary to transfer money to another bank?,TRANSFERS,TRANSFERS,TRANSFERS,TRANSFERS
+B22,"UPI transfer successful dikha raha hai, but receiver ko paisa nahi mila.",TRANSFERS,TRANSFERS,TRANSFERS,TRANSFERS
+B23,I accidentally cancelled a scheduled transfer. Can I initiate it again?,TRANSFERS,TRANSFERS,TRANSFERS,TRANSFERS
+B24,How long does an international bank transfer usually take?,TRANSFERS,TRANSFERS,TRANSFERS,TRANSFERS
+B25,"I added ₹5,000 to my travel card, but the balance is still showing zero.",TOPUPS,TOPUPS,TOPUPS,TOPUPS
+B26,"My card top-up failed, but the money was deducted from my savings account.",TOPUPS,TOPUPS,TOPUPS,TOPUPS
+B27,What is the maximum amount I can add to my prepaid card in one day?,TOPUPS,TOPUPS,TOPUPS,TOPUPS
+B28,Can I add money to my travel card using a different debit card?,TOPUPS,TOPUPS,TOPUPS,TOPUPS
+B29,"Maine bank transfer se wallet top-up kiya, lekin balance update nahi hua.",TOPUPS,TOPUPS,TOPUPS,TOPUPS
+B30,My KYC verification has been pending for more than five days. What should I do?,ACCOUNT,ACCOUNT,ACCOUNT,ACCOUNT
+B31,I recently shifted to Bengaluru. How can I update my residential address?,ACCOUNT,ACCOUNT,ACCOUNT,ACCOUNT
+B32,The application keeps asking me to verify my identity again and again.,ACCOUNT,ACCOUNT,ACCOUNT,ACCOUNT
+B33,I forgot my banking application passcode and cannot log in.,ACCOUNT,ACCOUNT,ACCOUNT,ACCOUNT
+B34,I want to close my bank account permanently. What is the procedure?,ACCOUNT,ACCOUNT,ACCOUNT,ACCOUNT
+B35,"The ATM deducted ₹2,000 from my account but did not dispense any cash.",CASH,CASH,CASH,CASH
+B36,"I requested ₹5,000 from the ATM, but it only gave me ₹4,000.",CASH,CASH,CASH,CASH
+B37,My debit card got stuck inside an ATM and the machine is not returning it.,CASH,CASH,CASH,CASH
+B38,"I tried withdrawing money abroad, but the ATM declined my transaction.",CASH,CASH,CASH,CASH
+B39,Can you recommend some good restaurants to visit in Bengaluru this weekend?,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
+B40,What will the weather be like in Goa next Monday?,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
