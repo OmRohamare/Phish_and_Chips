@@ -1,0 +1,7 @@
+time_ist	commit	tree	name	pred_sha256	auto	misroutes	fraud_missed	oos_auto	cost_per_1000	all_terms
+2026-12-09 21:47	5c516ea	clean	keyword_rules	3bb80d2e63d4	2418	547	84	9	59593	FAIL
+2026-12-09 21:47	5c516ea	clean	tfidf_lr	eaee6d2e70ab	2672	34	4	15	5283	PASS
+2026-12-09 21:47	5c516ea	clean	emb_keepstop	1abd4652871b	2663	35	0	26	2960	PASS
+2026-12-10 23:36	f444d56	clean	keyword	921d1a313245	2418	547	84	9	59593	FAIL
+2026-12-10 23:36	f444d56	clean	baseline	3f1366257b27	2605	38	0	19	3201	PASS
+2026-12-10 23:36	f444d56	clean	neural	dc4a7760a9a0	2541	46	0	34	3523	FAIL
